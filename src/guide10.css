@@ -1,0 +1,107 @@
+/* 远征手册与本机操作引导 */
+#box .ti .g10Entry,#tools .g10Entry{
+ display:inline-grid;place-items:center;min-width:28px;height:28px;width:28px;padding:0;
+ color:#f4d28e;background:#2a2016;vertical-align:middle;font:800 17px/1 var(--sans);
+ pointer-events:auto;clip-path:polygon(24% 0,76% 0,100% 50%,76% 100%,24% 100%,0 50%);
+ box-shadow:inset 0 0 0 2px #ae8652
+}
+#box .ti .g10Entry{margin-left:10px}
+#tools .g10Entry{margin:auto 3px}
+#stage [data-taught10]{outline:2px solid #ffce75;outline-offset:-2px;box-shadow:inset 0 0 11px #ffbc493f}
+#g10Tip[hidden],#g10Book[hidden]{display:none!important}
+#g10Tip,#g10Book{font-family:var(--sans);font-size:14px;color:#f8eedb;letter-spacing:0;text-shadow:none;line-height:1.48;text-align:left}
+#g10Tip{
+ position:fixed;width:min(304px,94vw);padding:8px 10px;box-sizing:border-box;
+ pointer-events:none;z-index:119;border:1px solid #a18255;border-left:3px solid #e2b56d;
+ background:linear-gradient(117deg,#302317fa,#191613fb);box-shadow:0 6px 20px #0006
+}
+#box .lo-b .ti:has(#g10Tip:not([hidden]))>p{display:none}
+#box .lo-b .ti #g10Tip{position:relative;top:auto!important;left:auto!important;margin-top:6px;width:min(465px,100%);z-index:2}
+#g10Tip>div,#g10Book header,#g10Book footer{display:flex;align-items:center;gap:7px}
+#g10Tip b{color:#ffe7b5;font-weight:800;font-size:14px;margin-right:auto}
+#g10Tip button,#g10Book button{font-size:13px;font-weight:700;line-height:1.3;padding:5px 8px;background:#382c1f;color:#f0d4a3;border:1px solid #987548;white-space:nowrap;pointer-events:auto}
+#g10Tip button{font-size:12px;padding:4px 5px}
+#g10Tip button[data-cmd="stop"],#g10Book button[data-cmd="back"]{background:transparent;color:#f1dcbe;border-color:transparent;font-size:19px;line-height:1}
+#g10Tip button[data-cmd="guide"]{color:#deb779;background:none;border:0}
+#g10Tip.compact10{width:min(212px,92vw);padding:5px 7px}
+#g10Tip.compact10>div{gap:3px;flex-wrap:wrap}
+#g10Tip.compact10 b{font-size:13px}
+#g10Tip.compact10 button{padding:2px 3px;font-size:11px}
+#g10Tip.compact10 p{font-size:12px}
+#g10Tip>p,#box .lo-b .ti #g10Tip p{font-size:13px;color:#efe6d5;font-weight:500;line-height:1.4;margin:4px 0 0;display:block}
+#g10Book{position:fixed;inset:0;z-index:1300;display:grid;place-items:center;background:#080706bf;pointer-events:auto;overscroll-behavior:contain}
+#g10Book section{width:min(770px,96vw);height:min(534px,92dvh);display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:linear-gradient(125deg,#31271c,#191715 56%);border:1px solid #ac8857;box-shadow:0 12px 40px #0009;outline:0}
+#g10Book header,#g10Book footer{padding:10px 18px;border-bottom:1px solid #705739}
+#g10Book header strong{font-size:20px;letter-spacing:.05em;margin-right:auto;color:#ffe9ba}
+#g10Book header strong:before{content:"⬡";margin-right:9px;color:#dfa95d}
+#g10Book footer{border-bottom:0;border-top:1px solid #705739}
+#g10Book footer span{margin-left:auto;font-size:13px;color:#c7b9a4}
+.g10Read{display:grid;grid-template-columns:180px minmax(0,1fr);min-height:0}
+.g10Read nav,.g10Read article{overflow:auto;overscroll-behavior:contain;scrollbar-color:#84663c #171410}
+.g10Read nav{background:#110f0cd4;padding:8px 0}
+#g10Book nav button{width:100%;padding:10px 14px;font-size:14px;text-align:left;border:none;color:#e3d8c6;background:none;border-left:3px solid transparent}
+#g10Book nav button span{display:inline-block;width:25px;font-size:12px;color:#d1a865}
+#g10Book nav button[aria-current="true"]{background:#433321;color:#ffe8b1;border-color:#d9ac64}
+#g10Book article{padding:24px;color:#d6a862}
+#g10Book article h2{color:#fff0cc;margin:8px 0;font-weight:800;font-size:24px}
+#g10Book article p{color:#e7dfd4;font-size:16px;margin:12px 0;line-height:1.65}
+#g10Book article button,#g10Tip [data-cmd="ok"]{color:#211810;background:#e4bb7d;border-color:#f1ce8e}
+#g10Book article button{padding:9px 16px}
+#g10Book button:hover,#g10Tip button:hover,#box .ti .g10Entry:hover,#tools .g10Entry:hover{filter:brightness(1.25)}
+#g10Book button:focus-visible,#g10Tip button:focus-visible{outline:2px solid #ffcd7f;outline-offset:-2px}
+.g10Stats{display:grid;gap:5px 10px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:12px 0 16px}
+.g10Stats>div{display:flex;align-items:center;gap:7px;font-size:13px;color:#dac6a6}
+.g10Stats svg{width:18px;height:18px;fill:currentColor;color:#ebc88d}
+@media(max-width:600px),(max-height:485px){
+ #g10Book header,#g10Book footer{padding:6px 10px}#g10Book footer span{font-size:11px}
+ .g10Read{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+ .g10Read nav{display:flex;padding:0}#g10Book nav button{width:auto;padding:10px;font-size:13px}
+ #g10Book article{padding:12px 14px}#g10Book article p{font-size:14px}
+ #box .lo-b .ti #g10Tip{max-width:min(338px,95vw);padding:4px 7px}#g10Tip>p,#box .lo-b .ti #g10Tip p{font-size:12px;margin-top:1px}
+}
+@media(orientation:landscape) and (max-height:520px){
+ #box .lo-b .ti:has(#g10Tip:not([hidden]))>small{display:none}
+ #box .lo-b .ti #g10Tip{margin-top:2px;width:min(360px,100%);padding:3px 5px}
+}
+
+
+/* 军械图鉴，含单独导出的离线参考页 */
+.arm12{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;min-width:0;overflow:hidden;line-height:1.4;text-align:left;color:#eee3cd}
+.arm12 *{box-sizing:border-box}
+.ar12f{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#181611;border-bottom:1px solid #66553c}
+.ar12f input,.ar12f select{font:inherit;font-size:14px;min-width:0;width:auto;color:#efdfbf;background:#30291f;border:1px solid #786445;border-radius:3px;height:34px;padding:3px 5px;pointer-events:auto;color-scheme:dark}
+.ar12f input{flex:1;padding-left:10px;user-select:text;-webkit-user-select:text;touch-action:auto}
+.ar12f input::placeholder{color:#c0b59f}
+.ar12f output{margin-left:auto;white-space:nowrap;color:#e5c58d;font-variant-numeric:tabular-nums;font-size:13px}
+.ar12list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,302px),1fr));align-items:start;align-content:start;gap:8px;min-height:0;padding:12px;overflow:auto;scrollbar-color:#99805b #14120e;overscroll-behavior:contain;touch-action:pan-y}
+.ar12list details{min-width:0;background:#171815;border:1px solid #514837;border-left:3px solid var(--ink);border-radius:3px}
+.ar12list details[open]{border-color:var(--ink)}
+.ar12list summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;padding:5px 9px 5px 4px;pointer-events:auto;min-height:70px}
+.ar12list summary::-webkit-details-marker{display:none}
+.ar12list summary:hover{background:#ffffff09}
+.ar12list summary:focus-visible,.ar12f :focus-visible{outline:2px solid #ffce7c;outline-offset:-2px}
+.ar12list img{width:58px;height:58px;flex-shrink:0;object-fit:contain}
+.ar12list summary b{color:var(--ink);font-size:15px;line-height:1.35}
+.ar12list summary em{margin-left:auto;color:var(--ink);font:700 13px/1.4 var(--sans,sans-serif);white-space:nowrap;text-align:right}
+.ar12list summary small,.ar12move small{display:block;color:#d7d1c1;font-size:12px;font-weight:400;line-height:1.55;margin-top:3px}
+.ar12info{color:#e9cf9a;padding:9px 12px 8px;border-top:1px solid #524634;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.ar12move{border-top:1px dotted #5f5647;margin-top:6px;padding:6px 0 2px;text-align:right;color:#bfaf92}
+.ar12move b{float:left;color:#ffedc2}.ar12move small{clear:both;text-align:left;font-size:13px}
+.ar12info a{display:block;margin-top:6px;color:#9ad8f0;text-underline-offset:3px}
+.ar12empty{padding:18px;text-align:center;grid-column:1/-1}
+@media(max-width:645px){
+ .g10Count{display:none}.ar12f{padding:6px;flex-wrap:wrap;gap:4px}
+ .ar12f input{flex:1 0 100%}.ar12f input,.ar12f select{height:31px;font-size:13px}
+ .ar12f select{flex:1;padding:3px 0}.ar12f output{font-size:12px}
+ .ar12list{padding:7px;gap:6px}.ar12list summary{min-height:60px}
+ .ar12list img{width:48px;height:48px}
+}
+
+.ar13list .aff13{color:#f5f3e9;padding:0 0 8px;font-size:14px}
+.vessel13{vertical-align:middle;width:30px;height:30px;object-fit:contain;margin:-5px 3px -4px 0}
+@media(max-width:410px){
+ #g10Book header{gap:3px;padding:6px}
+ #g10Book header strong{font-size:16px}#g10Book header strong:before{display:none}
+ #g10Book header button{padding:5px 6px;font-size:12px}
+ .ar13list summary small{font-size:11px}
+}

@@ -1,0 +1,199 @@
+/* 界园场景内的组件单独命名，不覆盖北线。 */
+.jyIndex2.dialog15{width:min(94vw,1120px);background:#17202a;--jade:#8aead6;--rose:#f6a3ab}
+.jyIndex2 .lookup15{flex:none}
+.jyBook2{display:grid;grid-template-columns:38% minmax(0,1fr);gap:1em;min-height:0;flex:1;margin:0 1.1em}
+.jyRoster2,.jySpecs2{overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y}
+.jyRoster2{display:grid;align-content:start;gap:5px;padding-right:5px}
+.jyIndex2 .jyRoster2 button,.jyTitle2{display:flex;align-items:center;gap:.84em;text-align:left;flex:none}
+.jyIndex2 .jyRoster2 button{border:0;background:#29353f;min-height:4.6em;padding:.32em .6em .32em .32em}
+.jyIndex2 .jyRoster2 button:hover{background:#364354}
+.jyIndex2 .jyRoster2 button[aria-pressed=true]{background:#fae340;color:#221c28}
+.jyRoster2 img,.jyTitle2 img{height:4em;width:4em;object-fit:cover;flex:none}
+.jyRoster2 b,.jyRoster2 small,.jyTitle2 b,.jyTitle2 small{display:block}
+.jyRoster2 b{font-size:1.12em}
+.jyRoster2 small{opacity:.76;font-size:.76em;margin-bottom:.22em}
+.jyCard2{display:flex;flex-direction:column;min-height:0;min-width:0;background:#222f3a}
+.jyStage2{isolation:isolate;position:relative;flex:1;min-height:44%;overflow:hidden;background:#4e6976}
+.jyStage2:before,.jyStage2:after{content:'';position:absolute;inset:-6px;z-index:-2}
+.jyStage2:before{background:var(--jy-scene) center 54%/cover;filter:blur(2.1px) saturate(.84)}
+.jyStage2:after{z-index:-1;background:radial-gradient(ellipse 15% 6% at 51% 83%,#131e27bf,transparent),linear-gradient(0deg,#091823eb,transparent 48%,#19223842)}
+.jyStage2 canvas{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.jyTitle2{position:absolute;bottom:.58em;left:.9em;text-shadow:0 2px 5px #071019;gap:.56em}
+.jyTitle2 img{width:3.35em;height:3.35em;border:1px solid #f7e3b2}
+.jyTitle2 small{font-size:.77em;color:#ffe9bb}
+.jyTitle2 b{font-size:1.44em}
+.jyMotions2{display:flex;flex:none;gap:2px;background:#12202c;min-height:2.44em}
+.jyIndex2  .jyMotions2 button{display:flex;align-items:center;justify-content:center;flex:auto;color:#f4f7f5;font-weight:700;font-size:.87em;background:#3b4b57;padding:.59em .1em;white-space:nowrap}
+.jyIndex2 .jyMotions2 button:is(:hover,:focus-visible,:active){background:#ffdd7d;color:#182031}
+.jySpecs2{padding:.82em 1em;font-size:.92em;flex:0 1 auto;min-height:0}
+.jyStats2{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;gap:1px}
+.jyStats2 span{font-size:.83em;background:#18232e;padding:.24em;color:#ccdae0}
+.jyStats2 b{display:block;font-size:1.44em;color:white;font-variant-numeric:tabular-nums}
+.jySpecs2 p,.jySpecs2 blockquote{margin:.53em 0;line-height:1.5}
+.jySpecs2 small{display:block;color:var(--jade)}
+.jySpecs2 blockquote{margin-bottom:0;color:#d0d3d9;border-top:1px solid #ffffff28;padding-top:.6em;font-size:.92em}
+@media(max-width:720px) and (orientation:portrait){
+ .jyIndex2.dialog15{height:96dvh;width:97vw}
+ .jyBook2{margin:0 .5em;display:flex;flex-direction:column;gap:.6em}
+ .jyRoster2{display:flex;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;flex:none;padding-bottom:.25em;scroll-snap-type:x proximity}
+ .jyIndex2 .jyRoster2 button{padding:.25em;display:flex;flex-direction:column;gap:2px;min-width:5.18em;scroll-snap-align:start}
+ .jyRoster2 b{font-size:.92em}
+ .jyRoster2 small{display:none}
+ .jyCard2{flex:1}
+ .jyStage2{min-height:35%}
+ .jySpecs2{font-size:1.05em}
+ .jyTitle2{font-size:.8em}
+ .jyTitle2 img{display:none}
+ .jyIndex2 .jyMotions2 button{font-size:.94em;min-height:3em}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .jyIndex2.dialog15{height:95dvh;max-height:96dvh}
+ .jyIndex2 .lookup15{padding:.35em .88em}
+ .jyIndex2 footer{display:none}
+ .jyBook2{grid-template-columns:26% minmax(0,1fr);margin:0 .6em .4em;gap:.5em}
+ .jyCard2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto}
+ .jyMotions2{grid-column:1;grid-row:2;flex-wrap:wrap}
+ .jyIndex2 .jyMotions2 button{min-width:3em}
+ .jySpecs2{grid-column:2;grid-row:1/3;padding:.58em}
+ .jyTitle2 img{display:none}
+ .jyTitle2{font-size:.76em}
+ .jyIndex2 .jyRoster2 button{font-size:.9em}
+}
+
+.jyLinks2,.jyLine2{display:flex;gap:6px;padding:.4em 0}
+.jyLinks2 button,.jyLine2 button{min-height:38px;background:#2d3e49;border:1px solid #648fa0;color:#d7f0f4;padding:7px 14px}
+.jyLinks2 button{flex:1}
+.jyLinks2 button:hover,.jyLine2 button:hover{background:#475968;color:#ffdf87}
+.jyLine2{flex-direction:column}
+.jyLine2 button{display:flex;align-items:center;text-align:left;white-space:normal}
+.jyLine2 button img{width:56px;height:56px;margin-right:12px}
+.jyLine2 small{display:block;color:#d1dfdf;margin-top:.24em;font-size:13px}
+.jyIndex2 .jyMotions2 button{text-align:center}
+/* 听运亭木盒。静态图和翻转图各占一个层，避免钱文一起缩放。 */
+.jyChoice15:is([data-jy-choice=coin],.cast15){width:min(94vw,710px);max-width:94vw;max-height:94vh;overflow:auto}
+.jyBox2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;perspective:760px;margin:12px 0 17px}
+.jyBox2>div{min-width:0;display:flex;flex-direction:column;align-items:center;padding:12px 6px;gap:6px;text-align:center;border-top:2px solid var(--metal);background:linear-gradient(173deg,#29404a,#16222e 85%);color:#f2ede8}
+.jyBox2>div>b{color:var(--metal);font-size:clamp(15px,1.33vw,20px);line-height:1.25}
+.jyBox2>div>b small{font-size:11px;display:inline-block;margin-left:6px;border:1px solid currentColor;padding:1px 3px;vertical-align:middle}
+.jyBox2 .jyPair2{display:flex;align-items:center;justify-content:center;gap:5px;font-size:13px}
+.jyPair2 img,.jyPair2 .av{width:26px;height:26px}
+.jyPair2 strong{background:#96d9dc;color:#172532;font-size:15px;padding:0 5px}
+.jyPair2 strong.light{background:#ffdc98}
+.jyBox2.jyBox2>div>p{font-size:clamp(12px,.96vw,15px);line-height:1.45;color:#d9e2e3;text-align:center;max-width:17em;margin:0;padding:0 4px}
+.jyDisk2{width:clamp(75px,min(9.5vw,19vh),145px);max-width:100%;aspect-ratio:1;position:relative;display:grid;place-items:center;isolation:isolate;flex:none}
+.jyDisk2:before,.jyDisk2:after{content:"";position:absolute;inset:0;z-index:-2;background:var(--rim) center/cover;clip-path:polygon(30% 4%,70% 4%,96% 30%,96% 70%,70% 96%,30% 96%,4% 70%,4% 30%);opacity:.87}
+.jyDisk2:after{background:var(--halo) center/cover;mix-blend-mode:screen;opacity:.34;clip-path:none;z-index:-1}
+.jyDisk2 img{width:86%;height:auto;object-fit:contain;display:block;filter:drop-shadow(0 6px 4px #0009)}
+@media(prefers-reduced-motion:no-preference){
+ .cast15 .jyDisk2 img{animation:coinTurn15 .83s ease-out both}
+ .cast15 .jyBox2>div:nth-child(2) .jyDisk2 img{animation-delay:.13s}
+ .cast15 .jyBox2>div:nth-child(3) .jyDisk2 img{animation-delay:.26s}
+}
+.jyReport2{background:#101c2b;color:#ecdfd1;padding:12px 14px;margin:6px 0}
+.jyReport2>small{margin-left:1em;color:#b5dacc}
+.jyReport2 .jyBox2{margin:9px 0}
+.jyReport2>p{font-size:13px;margin:0}
+.jyReport2 .jyDisk2{width:55px}
+.jyReport2 .jyBox2>div{padding:6px 3px;gap:4px}
+.jyReport2 .jyBox2 b{font-size:15px}
+.jyReport2.faded2 .jyBox2{filter:saturate(.57)}
+.jyTabs2{display:flex;gap:.32em;padding:0 1.16em .65em;flex:none;align-items:center}
+.jyLibrary2 .jyTabs2 button{padding:.34em .85em;font-size:max(12px,.94em);background:#304353;color:#bfccda;min-height:1.9em;white-space:nowrap}
+.jyLibrary2 .jyTabs2 button[aria-pressed=true]{background:#ffde99;color:#271f29}
+.jyShelf2{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:1.1em;flex:1;min-height:0;margin:0 1.1em}
+.jyCashList2,.jyVerse2{overflow:auto;min-height:0;scrollbar-width:thin;touch-action:pan-y;overscroll-behavior:contain}
+.jyCashList2{display:grid;align-content:start;gap:5px;grid-template-columns:repeat(auto-fill,minmax(max(90px,6.5em),1fr))}
+.jyLibrary2 .jyCashList2 button{display:flex;align-items:center;justify-content:center;flex-direction:column;min-width:0;font-size:1em;gap:.17em;padding:.4em;background:linear-gradient(148deg,#344651,#1f2c37);color:#fff}
+.jyLibrary2 .jyCashList2 button[aria-pressed=true],.jyLibrary2 .jyCashList2 button:hover{box-shadow:inset 0 0 0 2px var(--metal);background:#364756}
+.jyCashList2 button img{width:72%;max-width:101px;aspect-ratio:1}
+.jyCashList2 button b{font-size:max(12px,.83em);white-space:normal}
+.jyCashList2 button small{color:var(--metal);font-size:max(10px,.67em)}
+.jyVerse2{padding:1.5em 1.6em .5em;background:radial-gradient(ellipse at top,#446263,transparent 65%),#223039;color:#f8f4eb;text-align:center}
+.jyVerse2 .jyDisk2{margin:auto;width:min(60%,25vh)}
+.jyVerse2 h3{color:#fff3da;font-size:1.75em;margin:.3em 0 .05em}
+.jyVerse2 blockquote{margin:1.1em auto 1.7em;color:#f2deb8;max-width:11em;font:1.04em/1.55 KaiTi,"STKaiti",serif}
+.jyVerse2 blockquote{display:grid;grid-template-columns:auto auto;gap:.16em .85em;justify-content:center;text-wrap:balance}
+.jyVerse2 blockquote span{white-space:nowrap}
+@media(min-width:940px) and (min-height:621px){
+ .jyCashList2.jyTwelve2{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(110px,1fr))}
+ .jyTwelve2 button img{width:min(68%,10vh)}
+ .jyVerse2{padding:1.08em 1.28em .5em}
+ .jyVerse2 .jyDisk2{width:min(58%,19vh)}
+ .jyVerse2 blockquote{margin:.59em auto}
+ .jyVerse2 h3{margin:.1em 0}
+}
+.jyVerse2 p{text-align:left;font-size:max(12px,.9em);line-height:1.6;margin:.8em 0}
+.jyVerse2 p>b{display:block;color:var(--jade)}
+.jyVerse2 p:last-child{color:#c0ced2}
+@media(max-height:540px),(max-width:650px){
+ .jyChoice15 .jyBox2{margin:4px 0 7px;gap:4px}
+ .jyBox2>div{gap:3px;padding:4px 3px}
+ .jyBox2 .jyDisk2{width:clamp(44px,13vh,78px)}
+ .jyBox2>div>b{font-size:13px}
+ .jyBox2>div>b small{margin-left:3px;font-size:10px;padding:0 2px}
+ .jyBox2 .jyPair2{font-size:11px;gap:2px}
+ .jyPair2 img,.jyPair2 .av{width:19px;height:19px}
+ .jyBox2.jyBox2>div>p{font-size:11px;line-height:1.25;padding:0 1px}
+ .jyChoice15 .rw{margin:4px 0}
+ .jyVerse2{padding:.64em}
+ .jyShelf2{grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:6px}
+ .jyCashList2{grid-template-columns:repeat(auto-fill,minmax(77px,1fr))}
+ .jyVerse2 blockquote{margin:.5em auto}
+}
+@media(max-aspect-ratio:3/4){
+ .jyShelf2{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(0,1.2fr)}
+ .jyVerse2 .jyDisk2{width:min(24vw,13vh);float:left;margin-right:7px}
+ .jyVerse2 p{clear:both}
+ .jyVerse2 h3{font-size:1.46em}
+ .jyVerse2 blockquote{max-width:none;font-size:12px}
+ .jyLibrary2 .jyTabs2 button{padding:.25em .54em}
+ .jyTabs2{padding:0 .7em .5em;gap:4px}
+ .jyChoice15 .jyPair2 .av{display:none}
+}
+
+#stage.garden15 #pins .hb.inGarden2.e[data-aim]::after{
+ content:"";height:8px;width:18px;padding:0;margin-top:1px;clip-path:polygon(0 0,100% 0,50% 100%);animation:none
+}
+#stage.garden15 #pins .hb.inGarden2.e .defense9{line-height:1.16;padding:0 2px}
+#stage.garden15 #pins .hb.inGarden2.e .defense9 small{font-size:10px}
+#stage.garden15 .hb .sts .jyStat2{display:inline-flex;line-height:1.28;gap:2px;align-items:center;font-style:normal;white-space:nowrap;vertical-align:middle}
+.jyStat2 img{width:1.5em;height:1.5em;object-fit:cover}
+#stage.garden15 .hb .jyIntent2{white-space:nowrap;letter-spacing:0;max-width:142px;gap:3px;font-size:12px}
+#stage.garden15 .jyIntent2 .av{width:18px;height:18px}
+#stage.garden15 #bar .bs .jyOp2{background:#50423a;border-color:#dcb282;color:#ffe5ba}
+#stage.garden15 #bar .bs .jyOp2.sel{background:#775335;color:#fff}
+#stage.garden15 .jyOp2 img{width:2.1em;height:2.1em;object-fit:contain;margin-right:4px}
+#stage.garden15 .command10 .cw>.jyOffer2{display:flex;align-items:stretch;flex:1;min-width:0;gap:5px;grid-column:1/-1;width:100%;padding:3px}
+#stage.garden15 .jyOffer2>span{align-self:center;text-align:left;padding:4px 8px;line-height:1.45;flex:1;min-width:0;font-size:clamp(12px,.94vw,16px);color:#fbe8d8}
+#stage.garden15 .jyOffer2 button{flex:0 0 auto;padding:5px 13px;font-size:clamp(12px,1.1vw,17px);font-weight:bold}
+.jyPay2{align-self:center;font-size:13px;color:#fde1a8;background:#251f32ee;border-radius:3px;padding:3px 7px}
+ .jyPay2 i{display:none;font-style:normal}
+#stage.garden15:has(.inGarden2) #hud.live.fight #tb #tools #lgd{display:grid!important}
+@media(max-width:480px){
+ #stage.garden15 #hud.live.fight #tb #tools #lgd{width:28px;min-width:28px!important;padding-inline:0!important}
+ #stage.garden15 #pins .hb.inGarden2.e{width:min(90px,23vw)}
+ #stage.garden15 #pins .hb.inGarden2.e>.sts i.jyStat2{line-height:1.14;font-size:10px;padding:0 2px}
+ #stage.garden15 #pins .hb.inGarden2.e .jyStat2 img{width:12px;height:12px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #stage.garden15 #pins .hb.inGarden2:not(.e){width:74px}
+ #stage.garden15 #pins .hb.inGarden2:not(.e) .dodgeSlot15:has(.evadeTag15:not(.up)){display:none}
+ #stage.garden15 #pins .hb.inGarden2.e{width:83px}
+ #stage.garden15 #pins .hb.inGarden2 .sts>i{font-size:9px;line-height:1.06}
+ #stage.garden15 #pins .hb.inGarden2 .jyStat2 img{width:10px;height:10px}
+ #stage.garden15 #pins .hb.inGarden2.e .defense9 small{display:none}
+ #stage.garden15 #pins .hb.inGarden2.e .jyIntent2{font-size:9px;min-height:0;height:13px}
+ #stage.garden15 #pins .hb.inGarden2.e .jyIntent2 .av{width:11px;height:11px}
+}
+@media(max-width:890px),(max-height:510px){
+ #stage.garden15 .hb .jyIntent2{font-size:10px;gap:1px}
+ #stage.garden15 .jyIntent2 .av{width:14px;height:14px}
+ #stage.garden15 .jyOffer2 button{padding:3px 6px}
+ #stage.garden15 .jyOffer2>span{font-size:11px;line-height:1.22}
+}
+@media(max-width:590px){
+ #stage.garden15 .jyOffer2>span{display:none}
+ #stage.garden15 .jyOffer2 button{flex:1}
+ .jyPay2{font-size:11px;white-space:normal;text-align:center}
+ .jyPay2 i{display:inline}
+}

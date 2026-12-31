@@ -1,0 +1,102 @@
+/* 作用域仅限地下作战区。顶部显示已抵达的房间，右边沿用原有操作控件。 */
+.buried-strip{display:none}
+.buried .buried-strip{
+  position:absolute;display:flex;align-items:flex-start;justify-content:space-between;
+  top:0;left:0;width:var(--buried-left);padding:calc(var(--sat,0px) + 25px) 26px 64px;
+  background:linear-gradient(180deg,#09131de8 0,#101925a8 39%,transparent);
+  z-index:3;pointer-events:none;box-sizing:border-box;color:#faf6e9
+}
+.buried-title,.buried-path{display:flex;align-items:center;gap:15px}
+.buried-title>span{width:36px;height:36px;transform:rotate(45deg);border:2px solid var(--buried-c);position:relative}
+.buried-title{padding-left:7px;gap:20px}
+.buried-title>span::before,.buried-title>span::after{
+  content:"";position:absolute;inset:5px;background:var(--buried-c);
+  clip-path:polygon(0 0,100% 0,100% 33%,33% 33%,33% 100%,0 100%)
+}
+.buried-title>span::after{inset:17px 5px 5px 17px;transform:rotate(180deg)}
+.buried-title small{display:block;font-weight:650;font-size:13px;color:var(--buried-c);letter-spacing:.07em;line-height:1.2}
+.buried-title strong{display:block;font-size:clamp(20px,2.2vw,34px);line-height:1.3;letter-spacing:.04em;margin-top:5px}
+.buried-path{display:grid;grid-template-columns:1fr auto;gap:3px 7px;align-items:baseline;text-align:right;font-variant-numeric:tabular-nums}
+.buried-path b{font-size:24px;line-height:1;color:var(--buried-c)}
+.buried-path span{color:#d2dadf;font-size:14px}
+.buried-path>div{grid-column:1/-1;display:flex;gap:4px;transform:skew(-16deg);margin-top:7px}
+.buried-path i{display:block;width:clamp(8px,1.11vw,18px);height:6px;background:#76828c7a}
+.buried-path i.past{background:#f3f2de}
+.buried-path i.now{background:var(--buried-c);box-shadow:0 0 9px #ffcb5377}
+.buried #map,.buried #veil,.buried #hud,.buried #bar,.buried #mid,.buried #qar,.buried #side,
+.buried #tip,.buried #pins>:not(.pop),.buried .field-pin,.buried .q-bn,.buried-battle #map{display:none!important}
+.buried #cut,.buried-battle #cut{background:#131b27}
+.buried #toast{left:calc(var(--buried-left) * .5);max-width:calc(var(--buried-left) - 16px);pointer-events:none}
+.buried #nbar{left:calc(var(--buried-left) * .5);max-width:calc(var(--buried-left) - 18px)}
+.buried #box.on:not(:has(.gb,.lt,.pk,.bk,.lg_)){
+  display:flex;justify-content:flex-end;align-items:center;
+  padding:calc(12px + var(--sat,0px)) 17px calc(12px + var(--sab,0px)) 0;
+  background:linear-gradient(90deg,transparent 27%,rgba(6,15,26,.11) 50%,#0a131fe0 82%);
+  backdrop-filter:none;box-sizing:border-box
+}
+.buried #box>.card:not(.gb,.lt,.pk,.bk,.lg_){
+  width:calc(var(--buried-width) - 23px)!important;max-height:100%!important;
+  border-radius:5px!important;border:1px solid #667682!important;
+  border-top:4px solid var(--buried-c)!important;box-sizing:border-box;overflow:auto;
+  background:linear-gradient(140deg,#242e38fa,#151b23fc 80%)!important;
+  box-shadow:0 8px 39px #0309166b;margin:0
+}
+.buried #box>.ev:not(.lt){display:block;min-height:0}
+.buried #box>.ev>:not(.eb),.buried .f-re>header>img,.buried .f-re>header>q,.buried .tw>header>.em{display:none}
+.buried #box .eb{padding:22px}
+.buried #box .card.ev h3,.buried .nx_ h3,.buried .tw>header h3,.buried .f-re h3{color:#f9f3dc;letter-spacing:.035em}
+.buried .buried-choice .wh_{display:flex;flex-wrap:wrap;gap:6px}
+.buried .buried-choice .wh_ small:first-child{width:100%}
+.buried .buried-choice .wh_ button{min-width:0;flex:1;gap:5px;padding:6px}
+.buried .buried-choice .wh_ button small{white-space:normal}
+.buried .buried-choice .wh_ button u{display:block}
+.buried .buried-choice .wh_ button img{max-width:34px;max-height:34px}
+.buried .buried-choice .op{width:100%;min-width:0}
+.buried #box>.card.tw{overflow:hidden;height:min(736px,100%);display:flex}
+.buried .tw .gl,.buried .tw .g2{grid-template-columns:minmax(0,1fr)!important}
+.buried .tw .bd{overflow:auto;min-height:80px;padding:6px 15px 15px}
+.buried .tw .pay{flex-wrap:wrap}
+.buried .tw>header{padding:16px;gap:10px}
+.buried .tw .tabs{overflow-x:auto}
+.buried .tw .bd,.buried .tw button,.buried .tw .pay span,.buried .crew span{min-width:0}
+.buried .nx_ .crew.big{gap:7px}
+.buried .nx_ .bs{flex-wrap:wrap}
+.buried .nx_ .bs .bt{min-width:116px}
+.buried .nx_ .crew.big>div{min-width:0}
+.buried .nx_ .itl{flex-wrap:wrap}
+.buried-portrait.buried #box.on:not(:has(.gb,.lt,.pk,.bk,.lg_)){
+  top:var(--buried-height);padding:0 6px calc(6px + var(--sab,0px));
+  align-items:flex-end;justify-content:center;
+  background:linear-gradient(180deg,transparent,#101721 22%)
+}
+.buried-portrait.buried #box>.card:not(.gb,.lt,.pk,.bk,.lg_){
+  width:100%!important;max-width:100%!important;height:100%;padding-bottom:9px
+}
+.buried-portrait .buried-strip{width:100%;padding:calc(var(--sat,0px) + 15px) 15px 31px}
+.buried-portrait #toast{top:calc(var(--buried-height) - 54px);bottom:auto;width:94%}
+.buried-portrait #nbar{top:calc(var(--buried-height) - 48px);bottom:auto}
+@media(max-width:1040px),(max-height:580px){
+  .buried .buried-strip{padding:calc(var(--sat,0px) + 15px) 16px 40px}
+  .buried-title>span{width:24px;height:24px}
+  .buried-title>span::after{inset:13px 4px 4px 13px}
+  .buried-title{padding-left:3px;gap:13px}
+  .buried-title small{font-size:11px}
+  .buried-title strong{font-size:22px}
+  .buried-path b{font-size:20px}
+  .buried-path span{font-size:12px}
+  .buried-path>div{gap:3px}
+  .buried-path i{width:9px;height:5px}
+  .buried #box.on:not(:has(.gb,.lt,.pk,.bk,.lg_)){padding-right:6px}
+  .buried #box>.card:not(.gb,.lt,.pk,.bk,.lg_){width:calc(var(--buried-width) - 8px)!important}
+  .buried #box .eb{padding:13px}
+  .buried #box .wh_ button img{display:none}
+  .buried #box .wh_ button{font-size:12px}
+  .buried #box>.card.tw{overflow-y:auto}
+  .buried .tw .bd{padding:2px 9px 10px}
+  .buried .tw>header{padding:8px;gap:8px}
+  .buried .tw>header p{font-size:12px}
+}
+
+.den-save9{margin-top:14px;padding-top:9px;border-top:1px solid #596165}
+.den-save9 summary{padding:7px 0;color:#d6e0e5;font-size:14px;font-weight:700;cursor:pointer}
+.den-save9 summary:hover,.den-save9 summary:focus-visible{color:#ffdc72}

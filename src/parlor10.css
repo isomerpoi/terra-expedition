@@ -1,0 +1,189 @@
+/* 大厅、商铺、剧情和整备。保留原有布局、稀有度和阵营配色。 */
+#box > :is(.lob.lo-b,.card:not([class*="tutor"],[class*="teach"],[class*="guide"])){
+ --ink:#f5ecd8;--sub:#cbbda8;--acc:#efc47a;--on:#271a0d;--pap:#eddabb;
+ --card:#211d1a;--soft:#332c25;--line:#604d35;
+ --gold10:#efc47a;--jade10:#86dbc0;--clay10:#f29880;
+ --paper10:repeating-linear-gradient(128deg,#ffe3a204 0 1px,transparent 1px 5px),
+   radial-gradient(ellipse at 6% -18%,#573c2366,transparent 62%),linear-gradient(145deg,#26211dfc,#191817fc);
+ --edge10:linear-gradient(var(--gold10),var(--gold10));
+ --frame10:var(--edge10) left top/22px 1px no-repeat,var(--edge10) left top/1px 22px no-repeat,
+   var(--edge10) right top/22px 1px no-repeat,var(--edge10) right top/1px 22px no-repeat,
+   var(--edge10) left bottom/22px 1px no-repeat,var(--edge10) left bottom/1px 22px no-repeat,
+   var(--edge10) right bottom/22px 1px no-repeat,var(--edge10) right bottom/1px 22px no-repeat,
+   var(--paper10);
+ --rim10:inset 0 0 0 3px #161310a1,inset 0 0 0 4px #d4aa6b38,0 9px 20px #100d0a69;
+ --foil10:linear-gradient(#f8d590,#dfad5f);
+ --serif10:"STZhongsong","Noto Serif CJK SC","Songti SC","SimSun",serif;
+ color:var(--ink);scrollbar-color:#8c704c #181511;
+}
+#box > .card:not([class*="tutor"],[class*="teach"],[class*="guide"]),
+#box .lo-b :is(.lo-md,.who),#box .tw .detail7>section{
+ background:var(--frame10);border:1px solid #997749;border-radius:4px;box-shadow:var(--rim10);
+}
+#box .card :is(.bd,.gbd,.mts,.f-rg),#box .lo-b :is(.who,.n-ls,.lo-r){scrollbar-color:#876d4b #1b1713}
+#box .card :is(.x,.lv){color:var(--sub)}
+#box .card :is(.x,.lv):hover{color:#fff1ce}
+#box .card h3,#box .who h2,#box .lo-b .ha-h b,#box .lo-b .ha-b b{
+ font-family:var(--serif10);color:#f9e4bb;letter-spacing:.045em;font-weight:900;
+}
+#box .card h4,#box .lo-b :is(.ha-t,.who h5){color:var(--gold10)}
+#box .card :is(.hint,.eb>p),#box .card>p:not(.b,.g,.y),#box .lo-b :is(.ha-p,.who p,.lo-dd){color:#d9cebc}
+#box .card :is(.ge small,.wide small,.ro small,.tl p,.det small,.shop-help),
+#box .lo-b :is(.lo-wd small,.who .wpn small,.wide small){color:var(--sub)}
+#box .card :is(.ge,.ro,.wide,.sl,.det,.det q,.bt,.bt2,.pic,.wt,.x,.av,.it,.slot,.pr),
+#box .lo-b :is(.wide,.av,.wpn,.wpn q,.lo-tm>span,.lo-go,.lo-ck i,.wd-h>img,.wd-g img),
+#box .lo-b button:not(.lo-cls button){border-radius:3px}
+
+/* 标题保留原来的人物避让区域。 */
+#box.on.lobby{background:linear-gradient(180deg,#100c076b,transparent 38%,transparent 53%,#100d0ae0)}
+#box .lob.lo-b::before{background:radial-gradient(ellipse 68% 65% at 29% 36%,#221a12ed 0%,#241a10ca 48%,#241d1388 72%,transparent 100%)}
+#box .lo-b .ti h1{
+ color:#ffe6ae;letter-spacing:.085em;font-family:var(--serif10);font-weight:900;
+ text-shadow:0 2px #54331c,0 4px 4px #1a100de6,0 0 20px #1d130ec7;
+}
+#box .lo-b .ti :is(p,small){color:#fcf1dc;text-shadow:0 1px 3px #130e08,0 0 7px #130e08,1px 0 2px #130e08}
+#box .lo-b .ti small{color:#ebd3a6}
+#box .lo-b .lo-cls section{
+
+ background:linear-gradient(90deg,#17131060,transparent 70%),linear-gradient(160deg,#392e24f2,#201d19fa);
+ border-radius:3px;border-color:var(--class10,#dc8967);box-shadow:inset 0 0 0 1px #a0875f9c,0 4px 8px #0c080769;
+}
+#box .lo-cls .rng{--class10:#85c6a1}
+#box .lo-cls .mag{--class10:#c3a5df}
+#box .lo-cls .bar{--class10:#efc47a}
+#box .lo-cls h4 b{color:var(--class10,#dc8967)}
+#box .lo-cls :is(h4,button) small{color:#e1d5c1}
+#box .lo-cls button{border-radius:2px;background:#44392d;box-shadow:0 0 0 1px #cda97050}
+#box .lo-cls button>b{color:var(--ink);background:linear-gradient(#251e18eb,#171410fb)}
+#box .lo-cls button i{border-radius:0 0 3px 0;background:var(--pap)}
+#box .lo-cls .f-lo i{background:#655a4a}
+#box .lo-cls .f-lo>b{color:#beb5a7}
+#box .lo-cls .mte{box-shadow:0 0 0 2px var(--jade10)}
+#box .lo-cls button.me{box-shadow:0 0 0 1px #382712,0 0 0 3px var(--acc),0 0 13px #ffc06069}
+#box .lo-cls .me :is(i,b){background:var(--foil10)}
+#box .lo-cls .me :is(i,b,small){color:#2e1e0e}
+#box .lo-cls button:not(.me):hover{box-shadow:0 0 0 2px #f9dfae}
+#box .lo-md.ha-1{border-color:#bc9256}
+#box .lo-b .ha-h{
+ color:var(--gold10);background:linear-gradient(100deg,#50371f,#30251c 78%);
+ box-shadow:inset 0 -1px #b78745,inset 0 -3px #241914,inset 0 -4px #ab895742;
+}
+#box .lo-b .ha-h em.on{color:var(--jade10)}
+#box .lo-b .ha-h em.on::before{background:var(--jade10);box-shadow:0 0 0 3px #8cdabb23}
+#box :is(.lo-b,.n-bx) .ha-i,#box .lo-b .lo-sg{
+ background:#181512;border-radius:3px;border-color:#705939;box-shadow:inset 0 2px 5px #100c08a3;
+}
+#box :is(.lo-b,.n-bx) .ha-i:focus-within{border-color:var(--acc)}
+#box :is(.lo-b,.n-bx) .ha-i input{color:var(--ink)}
+#box :is(.lo-b,.n-bx) .ha-i input::placeholder{color:#ad9e87}
+#box .lo-b :is(.lo-se>div,.n-ls>button,.n-ls>div,.ha-so,.lo-wd,.cont,.wd-g button,.mtb .wide,.lo-tm button,.lo-cd button){
+ border-color:#715839;background:#332b22;border-radius:3px;
+}
+#box .lo-b :is(.lo-se .me,.lo-se .ok,.n-ls em.on){border-color:var(--jade10);color:var(--jade10)}
+#box .lo-b :is(.lo-se .em_>i,.wd-g img,.wd-h>img,.wpn q){background:#1d1915}
+#box .lo-b :is(.lo-wd,.cont,.wd-g button,.mtb .wide,.ha-so,.lo-tm button,.lo-cd button,.ha-b button,.n-ls>button,.n-rf):hover:not(:disabled){
+ background:#4a3927;border-color:var(--acc);color:#fff3dc;
+}
+#box .lo-b .lo-sg .on,#box .lo-b .wd-g button.on{background:var(--foil10)!important;color:var(--on)}
+#box .lo-b .lo-sg button:not(.on){color:var(--sub)}
+#box .lo-b .lo-sg button:not(.on):hover{background:#3b3128}
+#box .lo-b .lo-go,#box .lo-b .wd-ok{background:var(--card)}
+#box .lo-b .lo-ck:not([aria-pressed="true"]) i{border-color:#9c8057}
+#box .lo-b .n-ls .no_{color:#c8b99e}
+
+/* 按钮与标签，不改变点击范围。 */
+#box :is(.lo-b,.card) :is(.go,.bt2,.bt.pri,.bt.sel,.tw .see,.gt .on,.n-ph button,.lo-un){
+ background:var(--foil10);color:var(--on);border-radius:3px;
+ box-shadow:inset 0 0 0 1px #94612f,inset 0 0 0 2px #ffe4ad96,inset 0 -3px #b57a37,0 2px 3px #100a075e;
+}
+#box :is(.lo-b,.card) :is(.bt2,.tw .see,.n-ph button){background:linear-gradient(#f6ead0,#dcc7a4);box-shadow:inset 0 0 0 1px #a48a61,inset 0 -3px #9d7c51}
+#box :is(.lo-b,.card) :is(.go,.bt2,.bt.pri,.bt.sel,.tw .see,.n-ph button):hover:not(:disabled){background:linear-gradient(#ffe8b7,#f4c77b)}
+#box :is(.lo-b,.card) :is(.go,.bt2,.bt.pri,.bt.sel,.lo-un):disabled{
+ background:#39332d;color:#af9f8c;box-shadow:inset 0 0 0 1px #5f5041;
+}
+#box .lo-b .lo-un:hover:not(:disabled){background:linear-gradient(#ffe8b7,#f4c77b)!important}
+#box .card :is(.tabs,.gb nav) button.on{color:#ffdda0;background:linear-gradient(transparent 40%,#b8894124)}
+#box .card :is(.tabs,.gb nav) button.on::after{background:linear-gradient(90deg,transparent,var(--acc) 20% 80%,transparent)}
+#box .card .tabs i{background:#4a3928;border-radius:2px}
+#box .card .gt button:not(.on){color:#eadfcf;background:#393028;border-radius:3px}
+#box .card .gt button:not(.on):hover{background:#4a3927}
+
+/* 学识、城镇与个人装备。 */
+#box .card :is(.ge,.wide,.ro:not(.big,.aw),.sel_ button,.mts button,.pk3>section,.det.gv,.tks button){
+ border-radius:3px;border-color:#63503b;background:linear-gradient(105deg,#362d24,#2c2722);
+}
+#box .card :is(.ge,.wide,.sel_ button,.tks button):disabled{background:#27231e;border-color:#4b4034}
+#box .card :is(button.ge,.wide,button.ro,.sel_ button,.mts button,.tks button):hover:not(:disabled){
+ background:#443528;border-color:var(--gold10);
+}
+#box .card :is(.ge.sel,.tw .ge.selected7,.ge.selected7,.pk3>section.on){box-shadow:inset 0 0 0 1px var(--gold10);border-color:var(--gold10);background:#443528}
+#box .card :is(.mts small:not(.progress9),.f-rg small,.ge .fit,.market8 small,.split8 span){color:var(--sub)}
+#box .card .mts :is(img,em){border-radius:3px}
+#box .card .mts button em{color:var(--on);background:var(--foil10)}
+#box .card .mts button:disabled em{color:#d8cab3;background:#494035}
+#box .card .mts button.on em{background:#215a49!important;color:#a7f2cf!important}
+#box .card .mts button.f-of em{background:#594c3e!important;color:#ebddc5!important}
+#box .card .mts .progress9.done{color:var(--jade10)}
+#box .card .mts button.on{border-color:#487365}
+#box .card :is(.ge q,.det q,.sl em){background:#201b16;border-radius:3px}
+#box .card :is(.sl,.pay button,.pay .av,.gb h4 button,.bk button,.tks button,.parts7>div){border-radius:3px}
+#box .card .sl.r0{box-shadow:inset 0 0 0 1.5px #63503b}
+#box .card .sl.sel,#box .card .sl.put{box-shadow:inset 0 0 0 2px var(--acc)}
+#box .card :is(.sl:not(.r0),.gb h4 button):hover{background:#483829}
+#box .card :is(.pay .on,.parts7>div){background:#1b362f;border-color:#65947f}
+#box .card :is(.sel_ em,.pay .on b,.parts7 strong){color:var(--jade10)}
+#box .tw .pr{background:#193831;color:#a0e3ca;box-shadow:inset 0 0 0 1px #496e5f}
+#box .tw .ge[data-lack]:not([data-lack=""]) .pr,#box .tw button:disabled>.pr{background:#482823;color:#ffb59e;box-shadow:inset 0 0 0 1px #854635}
+#box .card :is(.det .b,.ro .b,.b:not(button),.no_ .b){color:var(--clay10)}
+#box .tw .market8,#box .card .field9{background:#33291f;border-color:var(--gold10);color:#e1d3bb;border-radius:2px}
+#box .card :is(.market8 b,.quote8 b,.field9 summary){color:var(--gold10)}
+#box :is(.card,.lo-b) .moves9>div{border-left-color:#ae8353;background:#efc47a0a}
+#box :is(.card,.lo-b) .moves9>div>b{color:var(--ink)}
+#box :is(.card,.lo-b) .moves9>div>strong{color:var(--gold10)}
+#box :is(.card,.lo-b) .moves9>div>small{color:var(--sub)}
+#box .tw .detail7{background:#110e0bce}
+#box .tw .detail7>section{color:var(--ink)}
+#box .tw .detail7 header img{background:#3b3024;border-radius:3px}
+#box .tw .detail7 header b{color:#f9e4bb;overflow-wrap:anywhere}
+#box .tw .detail7 :is(.desc7 p,small){color:var(--sub)}
+#box .tw .desc7{border-radius:3px;background:#332a22;box-shadow:inset 0 0 0 1px #dbad691f}
+#box .tw .detail7 [aria-label="确认出售装备"] .desc7 b{color:var(--jade10)}
+#box .tw .detail7 [aria-label="确认出售装备"] .go,#box .n-bx [data-now]{
+ color:#fff0dc;background:linear-gradient(#934737,#702f27);box-shadow:inset 0 0 0 1px #c68667,inset 0 -3px #51221b;
+}
+#box .tw .detail7 [aria-label="确认出售装备"] .go:hover,#box .n-bx [data-now]:hover{background:#a64e3d}
+#box .tw .detail7 .lv{background:#3b3128;color:var(--ink);box-shadow:inset 0 0 0 1px #897453;border-radius:3px}
+#box .tw .detail7 .lv:hover{background:#574333}
+#box .tw .detail7 footer{flex-wrap:wrap}
+#box .tw .detail7 header button.x{min-width:34px;flex:none}
+#box .card.rs li,#box .card.rs li i,#box .card :is(.si,.si>q,.opt button,.way>div,.f-ps div button){border-radius:3px}
+#box .card :is(.f-ps section,.oo){border-radius:3px;background:var(--soft);border-color:#63503b}
+#box .card .f-ps section.on{border-color:var(--gold10)}
+#box .card :is(.f-ps small,.f-ps section>i,.f-doll small,.tks span,.oo small,.f-lg){color:var(--sub)}
+#box .card :is(.f-ps div button,.pt_.ok,.rs li i){background:#473b2e}
+#box .card :is(.si>q){background:#1e1a16}
+#box .card .opt button:hover{background:#493829}
+#box .card .f-doll .f-no{background:repeating-linear-gradient(135deg,#39322a 0 5px,#221e1a 5px 10px)!important}
+
+/* 地下行商原有专用外框样式优先级高，保留独立场景的尺寸。 */
+.buried #box > .card.tw:not(.gb,.lt,.pk,.bk,.lg_){
+ border-color:#a88855!important;border-top:2px solid var(--gold10)!important;
+ background:var(--frame10)!important;box-shadow:var(--rim10);
+}
+#talk .k-pt{background:linear-gradient(#4f4030,#1b1713);box-shadow:inset 0 0 0 1px #997347}
+#talk .k-hd i{background:#443223;box-shadow:inset 0 0 0 1px #bc935c}
+#talk .k-hd svg{fill:#edc17b}
+#talk .k-hd .w{stroke:#edc17b}
+#talk .k-hd b{background:linear-gradient(90deg,#35281e,#221c16ec);color:#f8d395;box-shadow:inset 0 -1px #dca965}
+#talk .k-tx p{color:#fff3da}
+#talk .k-bt button{background:#251d16db;border-color:#977745;color:#f2ddbb;border-radius:2px}
+#talk .k-bt button:hover{background:#efc47a;color:#22180f}
+#talk .k-bt small{color:#e0ceb1}
+@media(max-width:820px){
+ #box .lob.lo-b::before{background:radial-gradient(ellipse 75% 69% at 32% 37%,#241910eb 28%,#30231a9c 64%,transparent 100%)}
+ #box .lob.lo-b .ti h1{letter-spacing:.035em}
+ #box .tw .detail7 header b{font-size:18px}
+ #box .lo-b .lo-cls button.me{box-shadow:0 0 0 2px var(--acc)}
+ #box .lo-b .lo-cls .mte{box-shadow:0 0 0 1.5px var(--jade10)}
+}
+

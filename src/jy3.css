@@ -1,0 +1,226 @@
+/* TE-02 · 图册和终局。沿用桌面字库、明黄焦点与行动面板。 */
+.garden15 .intel15 nav button{width:auto;flex:1;min-width:0;padding-inline:.15em;gap:.12em;font-size:max(12px,1.2em)}
+.garden15 .intel15 nav button svg{display:none}
+.garden15 .intel15 nav [data-15=end]{color:#ffeb9c}
+.jyIndex2 .jyJump3{display:flex;justify-content:space-between;align-items:center;min-height:2.7em;gap:1em}
+.jyJump3 button,.jyScene3 button,.jyBrief3 button strong{background:#ffe500;color:#201f2a;font-weight:800;white-space:nowrap;padding:.45em 1em}
+.jyJump3 button:hover,.jyScene3 button:hover,.jyNames3 button:hover,.jyBrief3 button:hover strong{background:#ffef8c;color:#171d25}
+.jyLeaves3{flex:1;min-height:0;display:grid;grid-template-columns:minmax(14em,31%) 1fr;gap:1em;padding:1em;color:#fff}
+.jyLeaves3>aside,.jyLeaves3>article{display:flex;flex-direction:column;min-height:0;background:#212e39;min-width:0}
+.jyLeaves3 nav,.jyLeaves3>article{overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y}
+.jyLeaves3 aside>div{color:#c1d3db;display:flex;justify-content:space-between;padding:.75em 1em;align-items:center;flex:none}
+.jyLeaves3 aside>div b{font-size:1.28em;color:#ffea68}
+.jyLeaves3 nav{flex:1;display:grid;grid-template-rows:repeat(5,minmax(4.3em,1fr));gap:3px}
+.jyLeaves3 nav button{display:flex;align-items:center;gap:.6em;text-align:left;background:#33424f;color:white;padding:.6em .75em;border:0}
+.jyLeaves3 nav button:hover{background:#44576a}
+.jyLeaves3 nav button[aria-pressed=true]{background:#ffe241;color:#171b20}
+.jyLeaves3 nav button[aria-pressed=true] img{filter:brightness(.36) saturate(2)}
+.jyLeaves3 nav button span{display:grid;gap:.2em}
+.jyLeaves3 nav button b{font-size:1.19em;letter-spacing:.04em}
+.jyLeaves3 nav button small{font-size:.75em;opacity:.8}
+.jyLeaves3 nav button i{margin-left:auto;font-style:normal;writing-mode:vertical-rl;opacity:.75;letter-spacing:.11em;font-size:.69em}
+.jySeal3{height:3.2em;width:3.2em;flex:none;object-fit:contain;vertical-align:middle}
+.jyScene3{display:flex;align-items:end;justify-content:space-between;flex:1 0 43%;position:relative;padding:1.2em 1.4em;isolation:isolate;background:#17212b}
+.jyScene3:before,.jyScene3:after{position:absolute;content:'';z-index:-1;inset:0}
+.jyScene3:before{background:var(--scene3) center 43%/cover no-repeat}
+.jyScene3:after{background:linear-gradient(10deg,#0e1824f5 0,#0b111d80 32%,transparent 68%)}
+.jyScene3 small{font-weight:bold;color:#fff;letter-spacing:.075em;text-shadow:0 1px 4px #020204}
+.jyScene3 h2{margin:.08em 0 0;font:800 2.26em/1.2 M,var(--sans);letter-spacing:.08em;color:white}
+.jyScene3>small{background:#17212cbf;padding:.35em .65em}
+.jyTrail3{display:flex;flex-direction:column;gap:.75em;padding:1em 1.3em 1.1em}
+.jyTrail3>header{display:flex;align-items:center;gap:1em}
+.jyTrail3>header img{flex:none;width:4.4em;height:4.4em;object-fit:contain}
+.jyTrail3>header small{color:var(--ink3);font-weight:800;font-size:.87em}
+.jyTrail3 p{margin:.23em 0 0;line-height:1.59;text-wrap:pretty}
+.jyTrail3>p,.jyTrail3>footer{font-size:.88em;color:#cbdbdf}
+.jyTrail3>footer{font-size:.78em;color:#99cfcc;border-top:1px solid #95a9b44a;padding-top:.7em}
+.jyProgress3,.jyNames3{display:flex;align-items:stretch;flex-wrap:wrap;gap:.35em}
+.jyProgress3 span{font-size:.8em;padding:.34em .64em;background:#1b2631;color:#b6c4cc}
+.jyProgress3 span.found{background:#154643;color:#9ef9df}
+.jyNames3 button{background:#334553;display:flex;align-items:center;gap:.57em;padding:.25em .74em .25em .25em;color:#fff}
+.jyNames3 img{width:2.45em;height:2.45em;object-fit:cover}
+.jyNames3 b{font-size:.88em}
+.jyBrief3{margin:.6em 0 .95em;background:#22323c;color:#fff;border-left:3px solid #d8b972}
+.jyBrief3 button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;background:#18242e;color:#fff;text-align:left;padding:.4em .7em}
+.jyBrief3 button>span,.jyBrief3 button>strong{font-size:.9em}
+.jyBrief3 button b{font-size:1.2em}
+.jyBrief3 button>div{display:flex}
+.jyBrief3 .jySeal3{width:2em;height:2em}
+.jyBrief3 p{margin:0;padding:.45em .75em;font-size:.9em;line-height:1.44}
+.jyBrief3 p:last-child{padding-top:0;color:#acdccc}
+.jyBrief3 p span{display:inline-flex;gap:4px;align-items:center;color:#ffe3a4;margin-right:.6em}
+.jyBrief3 p img{width:2em;height:2em}
+.jyBrief3 p small{padding-right:.7em}
+.jyChoice15.jyFork3{width:min(580px,94vw);max-height:min(91dvh,710px);overflow:auto;overscroll-behavior:contain}
+.jyFork3 header{display:flex;gap:1.1em;align-items:center;border-bottom:1px solid #8098ab5c;padding-bottom:.58em}
+.jyFork3 header img{display:block;object-fit:contain;width:5.7em;height:5.7em;background:radial-gradient(ellipse,#af95744f,transparent 70%)}
+.jyFork3 header small{font-size:.79em;color:#b0d2d6}
+.jyFork3 header h3{margin:.22em 0 .17em}
+.jyFork3 .bs{display:flex;flex-wrap:wrap;gap:.4em}
+.jyFork3 .bs button{flex:1 0 7em;padding:.66em .7em;min-height:38px}
+.jyFork3 .rw{line-height:1.72;text-align:left;white-space:normal;padding:.6em}
+.tw .shop-help .jyRevisit3{display:inline-flex;align-items:center;background:#352e48;color:#ffe380;border:1px solid #ae9454;padding:.35em .65em;font-size:1em;min-height:2em}
+.jyEnd3[open]{position:fixed;inset:0;border:none;overflow:hidden;padding:0;margin:0;display:block;max-width:none;max-height:none;width:100vw;height:100dvh;background:#0c0e14;color:white;--u3:min(1vw,1.78dvh);--side3:max(5.5vw,env(safe-area-inset-left));font-family:M,var(--sans);font-size:max(13px,calc(1.24*var(--u3)));line-height:1.36;text-align:left;isolation:isolate}
+.jyEnd3::backdrop{background:#080b0e}
+.jyEnd3 button{font:800 1em/1.4 M,var(--sans);border:0;border-radius:0;cursor:pointer;color:#fefefe;background:#1d2734c7;padding:.57em 1.18em;letter-spacing:.04em}
+.jyEnd3 button:focus-visible{outline:2px solid white;outline-offset:3px}
+.jyEnd3 .jyPainting3,.jyEnd3 .jyMat3{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover;object-position:center 42%;z-index:-2}
+.jyEnd3 .jyMat3{z-index:-1;background:linear-gradient(0deg,#080a10f7,#080b12ab 19%,transparent 50%,transparent 76%,#0a0f17ac),radial-gradient(ellipse at 7% 92%,#050b12b0 8%,transparent 57%)}
+.jyEnd3 header,.jyEnd3 footer{display:flex;align-items:center;position:absolute;left:var(--side3);right:var(--side3);gap:1em}
+.jyEnd3 header{top:5.4%;font-size:.95em;letter-spacing:.09em;text-shadow:0 1px 4px #10121e}
+.jyEnd3 header b{display:inline-block;background:var(--ink3);color:#181922;padding:.18em .48em;letter-spacing:0;text-shadow:none}
+.jyEnd3 header i{height:1px;background:#fffc;opacity:.47;flex:1}
+.jyEnd3 header button{font-size:.91em;border:1px solid #ffffff73}
+.jyEnd3 button:hover{background:#587385}
+.jyEnd3 .jyCaption3{position:absolute;left:var(--side3);bottom:22%;width:min(91vw,38em);text-shadow:0 2px 8px #0e101f99}
+.jyEndMark3{display:flex;align-items:center;gap:1.1em}
+.jyEndMark3 .jySeal3{box-sizing:content-box;width:36px;height:40px;padding:.57em;outline:1px solid var(--ink3);outline-offset:3px;filter:drop-shadow(0 .08em .25em #0c141aab);background:#10151ec9;border:1px solid #ffffff4f}
+.jyEnd3 .jyEndMark3{gap:1.56em;padding-left:4px}
+.jyEnd3 footer .jySeal3{max-width:36px;max-height:40px}
+.jyEndMark3 small{font-size:.85em;letter-spacing:.17em;color:var(--ink3);font-weight:800}
+.jyEnd3 h1{font:800 clamp(34px,calc(var(--u3)*5.4),106px)/1.17 M,var(--sans);color:#fff;letter-spacing:.11em;margin:.04em 0 0}
+.jyEnd3 .jyCaption3>p{font-size:1.12em;line-height:1.7;margin:.8em 0 0;max-width:34em;text-wrap:pretty;color:white}
+.jyEnd3 footer{bottom:max(5%,env(safe-area-inset-bottom));padding-top:1.15em;border-top:1px solid #fff5}
+.jyEnd3 footer>div{display:grid;gap:.28em;flex:1}
+.jyEnd3 footer strong{font-size:.91em}
+.jyEnd3 footer small{font-size:.82em;color:var(--ink3);letter-spacing:.09em;font-weight:800}
+.jyEnd3 footer nav{display:flex;gap:.36em}
+.jyEnd3 nav i{display:grid;place-items:center;opacity:.72}
+.jyEnd3 nav .this3{opacity:1;border-bottom:2px solid var(--ink3)}
+.jyEnd3 nav .jySeal3{width:2.55em;height:2.55em}
+.jyEnd3 footer button{font-size:1.1em;color:#171825;background:#ffe500;padding:.81em 1.72em;min-width:10em;margin-left:1em}
+.jyEnd3 footer button:hover{background:#fff397}
+.jyEnd3 [data-return3]{display:none;position:absolute;bottom:max(2.7%,env(safe-area-inset-bottom));right:3%;opacity:.65}
+.jyEnd3.art3 [data-return3]{display:block}
+.jyEnd3.art3 .jyPainting3{object-fit:contain;object-position:center}
+.jyEnd3.art3 :is(header,footer,.jyMat3,.jyCaption3){display:none}
+@media(prefers-reduced-motion:no-preference){
+ .jyEnd3 .jyPainting3{animation:jyReveal3 .8s ease both}
+ .jyEnd3 .jyCaption3{animation:jyCaption3 .52s .19s ease both}
+ @keyframes jyCaption3{from{opacity:0;transform:translateY(.8em)}}
+ @keyframes jyReveal3{from{opacity:0}}
+}
+@media(max-height:590px){
+ .jyEnd3[open]{font-size:max(11px,calc(1.51*var(--u3)))}
+ .jyEnd3 header{top:3%}
+ .jyEnd3 .jyCaption3{bottom:23%;width:54vw}
+ .jyEnd3 .jyCaption3>p{font-size:1.08em;line-height:1.38;margin:.5em 0 0}
+ .jyEndMark3 .jySeal3{width:30px;height:34px;padding:5px}
+ .jyEnd3 h1{font-size:3em}
+ .jyEnd3 footer{bottom:4%;padding-top:.6em}
+ .jyEnd3 footer button{padding:.55em .8em;min-width:8.5em}
+ .jyLeaves3{padding:.45em;gap:.5em;grid-template-columns:minmax(12em,30%) 1fr}
+ .jyLeaves3 aside>div{padding:.25em .6em}
+ .jyLeaves3 nav{grid-template-rows:repeat(5,minmax(3.55em,1fr))}
+ .jyLeaves3 nav button{padding:.24em .54em;gap:.45em}
+ .jyLeaves3 nav button b{font-size:1em}
+ .jyLeaves3 nav button img{height:2.5em;width:2.5em}
+ .jyScene3{padding:.6em 1em;flex-basis:41%}
+ .jyScene3 h2{font-size:1.65em}
+ .jyTrail3{padding:.55em .78em .8em;gap:.36em}
+ .jyTrail3>header img{width:3.25em;height:3.25em}
+ .jyTrail3 p{line-height:1.4}
+ .jyTrail3 .jyNames3{font-size:.84em}
+ .jyFork3 header img{width:4em;height:4em}
+}
+@media(max-aspect-ratio:1/1){
+ .jyLeaves3{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);padding:.56em;gap:.45em}
+ .jyLeaves3 aside>div,.jyLeaves3 nav button i,.jyLeaves3 nav button small{display:none}
+ .jyLeaves3 nav{display:flex}
+ .jyLeaves3 nav button{flex:1;flex-direction:column;gap:.25em;text-align:center;padding:.3em .08em}
+ .jyLeaves3 nav button b{font-size:.94em;letter-spacing:0}
+ .jyLeaves3 .jySeal3{width:2.4em;height:2.4em}
+ .jyEnd3 header{gap:.55em;font-size:.85em}
+ .jyEnd3 .jyCaption3{bottom:21%;width:88%}
+ .jyEnd3 .jyCaption3>p{line-height:1.6}
+ .jyEnd3 .jyPainting3{object-position:52% 48%}
+ .jyEnd3 .jyEndMark3 img{height:36px;width:32px;padding:6px}
+ .jyEnd3 footer nav{display:none}
+ .jyEnd3 footer button{min-width:0;padding:.68em .8em}
+ .jyBrief3 button>div{display:none}
+ .jyLinks2 button{padding:6px 2px;font-size:.86em}
+}
+
+/* 战场行动栏的即时攻略。与职业技能和骰格共用一次 ASK 生命周期。 */
+#stage #bar .command10>.jyOrder3{--jy-accent:#9cf0dc;display:flex;align-items:center;gap:9px;position:absolute;right:calc(50% + clamp(255px,20vw,345px));bottom:12px;width:min(328px,calc(50vw - clamp(255px,20vw,345px) - 16px));order:0;pointer-events:auto;text-align:left;justify-content:space-between;color:#fff;background:linear-gradient(108deg,#181d2bf7,#222535ef);box-shadow:0 4px 14px #15112144,inset 0 0 0 1px #f8f6ff3b;border:0;border-left:4px solid var(--jy-accent);border-radius:0;padding:10px 12px;line-height:1.25;filter:none}
+#stage #bar .command10>.jyOrder3:is(:hover,:focus-visible){outline:2px solid var(--jy-accent);outline-offset:0}
+#stage #bar .command10>.jyOrder3.urgent3{--jy-accent:#ffb593}
+#bar .jyOrder3 img{flex:none;width:54px;height:60px;object-fit:contain;filter:drop-shadow(0 5px 6px #070415bb)}
+#bar .jyOrder3 .jyStatus3{flex:1;display:flex;min-width:0;gap:3px 7px;align-items:center;flex-wrap:wrap;white-space:normal}
+#bar .jyStatus3 small{display:block;width:100%;font-size:11px;letter-spacing:.08em;color:var(--jy-accent);font-weight:700}
+#bar .jyStatus3 b{font-size:16px;color:white;letter-spacing:.04em}
+#bar .jyStatus3 strong{font-size:12px;color:var(--jy-accent)}
+#bar .jyStatus3 em{text-wrap:pretty;display:block;flex-basis:100%;min-width:0;font-size:13px;line-height:1.45;color:#e7e6ec;font-weight:400;font-style:normal}
+#bar .jyGo3{display:grid;place-items:center;grid-template-columns:14px repeat(var(--n),19px);gap:2px;align-self:center;flex:none;color:#ede3d4}
+#bar .jyGo3 b{font-size:11px;color:#c2c6d4;font-weight:550}
+#bar .jyGo3 i{font-size:16px;display:grid;place-items:center;height:18px;width:19px;line-height:1;border:1px solid #d3c7ac79;background:#565159;font-style:normal}
+#bar .jyGo3 i.jrAlarm3{background:#ac4937;color:#fff2df;border-color:#f89e7f}
+#bar .jyGo3 i.jrFlip3{box-shadow:inset 0 0 0 2px #fff054;color:#fff054}
+#bar .jyGo3 b.jrNow3{color:#fff054;font-weight:900}
+#stage #bar .command10 .bs .bt.need15:not(:disabled,:hover){color:#ffdf87;box-shadow:inset 0 -3px #ffdf87}
+#stage.garden15 #bar .jySelect3 button{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:6px 3px}
+#stage.garden15 #bar .jySelect3 :is(b,small){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit;max-width:100%;font-size:12px}
+#stage.garden15 #bar .jySelect3 small{font-weight:500;font-size:11px}
+#pins .jySword3{position:absolute;width:clamp(35px,6vw,94px);height:auto;pointer-events:none;filter:drop-shadow(0 0 10px #ffaf66);z-index:8}
+@media(min-width:925px) and (max-width:1110px){
+ #bar .jyOrder3 img{display:none}
+ #stage #bar .command10>.jyOrder3{padding:7px 9px;right:calc(50% + 230px);width:calc(50vw - 245px)}
+ #stage #bar .jyOrder3[data-route3="3"] em{display:none}
+}
+@media(max-width:924px),(max-height:545px){
+ #stage #bar .command10>.jyOrder3{position:static;flex:none;width:max-content;max-width:100%;padding:4px 7px;gap:6px;border-left-width:3px}
+ #bar .jyOrder3 img,#bar .jyOrder3 .jyStatus3 em{display:none}
+ #bar .jyOrder3 .jyStatus3{gap:2px 6px}
+ #bar .jyOrder3 .jyStatus3 small{width:auto;font-size:10px}
+ #bar .jyOrder3 .jyStatus3 b{font-size:12px}
+ #bar .jyOrder3 .jyStatus3 strong{font-size:11px}
+ #bar .jyGo3{grid-template-columns:12px repeat(var(--n),15px);gap:1px}
+ #bar .jyGo3 i{height:13px;width:15px;font-size:11px}
+ #bar .jyGo3 b{font-size:9px;line-height:1.1}
+ #bar .jyGo3 i.jrFlip3{box-shadow:inset 0 0 0 1px #fff054}
+}
+@media(max-width:600px){
+ #bar .jyOrder3 .jyStatus3 small{display:none}
+ #bar .jyOrder3[data-route3="3"] .jyStatus3{max-width:184px}
+ #stage #bar .command10 .cw .jySelect3{gap:2px}
+ #stage #bar .command10 .cw .jySelect3 button{font-size:11px;padding:4px 1px}
+}
+@media(max-height:545px) and (orientation:landscape){
+ #stage #bar .command10>.jyOrder3{position:absolute;right:auto;left:0;top:0;max-width:19vw;padding:2px 5px;transform:translateY(-16%);gap:2px}
+ #bar .jyOrder3 .jyStatus3 small,#bar .jyOrder3[data-route3="3"] .jyStatus3{display:none}
+ #bar .jyOrder3 .jyStatus3 strong,#bar .jyOrder3 .jyStatus3 b{font-size:10px}
+ #bar .jyOrder3 .jyGo3 .jrCol3{display:none}
+ #stage #bar .command10>.jyOrder3{bottom:auto;min-height:38px;transform:none}
+}
+@media(max-width:600px) and (orientation:portrait){
+ /* 同一行容纳战况与本次检定。不挡住棋盘下面的近卫或最后一位干员。 */
+ #stage #bar .command10:has(>.jyOrder3){
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:4px 5px;align-items:center;justify-items:center
+ }
+ #stage #bar .command10>.jyOrder3{grid-area:1/1;position:static;width:100%;min-height:39px;gap:3px;padding:3px 5px}
+ #stage #bar .command10>.jyOrder3 .jyStatus3{gap:1px 3px;line-height:1.2}
+ #stage #bar .command10>.jyOrder3 .jyStatus3 b{font-size:11px}
+ #stage #bar .command10>.jyOrder3 .jyStatus3 strong{font-size:10px}
+ #stage #bar .command10:has(>.jyOrder3)>.dw{grid-area:1/2;width:100%;min-height:30px;gap:1px}
+ #stage #bar .command10:has(>.jyOrder3)>.dw .jyPay2{white-space:normal;text-align:center;font-size:11px;line-height:1.3;padding:2px 3px}
+ #stage #bar .command10:has(>.jyOrder3)>:is(.bs,.cw,.quick7,.sheet10){grid-column:1/-1}
+ #stage #bar .command10:has(>.jyOrder3)>.bs{width:100%;gap:1px;padding:2px;justify-content:safe center;flex-wrap:nowrap;overflow-x:auto}
+ #stage #bar .command10:has(>.jyOrder3)>.bs .bt{flex:1 1 0;min-width:32px;max-width:52px;min-height:39px;padding:0}
+ #stage #bar .command10:has(>.jyOrder3)>.bs .bt>span{max-width:100%;min-width:0;line-height:1.08;text-align:center}
+ #stage #bar .command10:has(>.jyOrder3)>.bs .bt>span :is(b,small){font-size:10px;max-width:100%;white-space:normal;line-height:1.08;text-wrap:balance;overflow-wrap:anywhere}
+ #stage.garden15 #pins .hb.inFinal3.e .defense9 small{display:none}
+ #stage.garden15 #pins .hb.inFinal3.e .jyIntent2{font-size:10px;min-height:15px}
+ #stage.garden15 #pins .hb.inFinal3 .sts>i{font-size:10px;line-height:1.13}
+ #stage.garden15 #pins .hb.inFinal3:not(.e) .dodgeSlot15:has(.evadeTag15:not(.up)){display:none}
+}
+@media(max-width:355px) and (orientation:portrait){
+ #stage #bar .command10:has(>.jyOrder3)>.bs .bt{min-width:29px}
+ #stage #bar .command10:has(>.jyOrder3)>.bs .bt>span :is(b,small){font-size:9px}
+ #stage #bar .command10>.jyOrder3[data-route3="3"] .jyStatus3 strong{display:none}
+}
+@media(max-height:545px) and (orientation:landscape) and (max-width:775px){
+ #stage #bar .command10>.jyOrder3{max-width:20vw;min-height:25px;transform:translateY(-3px);padding:1px 4px}
+ #stage #bar .command10>.jyOrder3 .jyStatus3 strong{display:none}
+ #bar .jyGo3{grid-template-columns:10px repeat(var(--n),13px)}
+ #bar .jyGo3 i{width:13px;height:11px}
+}

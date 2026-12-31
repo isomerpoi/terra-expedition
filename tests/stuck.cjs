@@ -1,0 +1,7 @@
+/* 找卡住的局：node tests/stuck.cjs 人数 起 数 [地图] */
+require('../src/_load')('Game,OPS');const [,,n,off,N,map='jieyuan']=process.argv;const roster=Object.keys(OPS);
+const un=['wake','map','hope','aegir28','city29','ftkround','near16','thief16','relief17','crew17','vote17','supply20','support21','pyro22','comfort23','balance24','brew25','tale26','party27','prep28',...(map==='jieyuan'?['map_jieyuan','jy_actors2','jy_ends3','jy_maze5','jy_liuer','jy_gates6','jy_tough7','jy_foe8']:[]),...(+n>3?['six29']:[])];
+(async()=>{for(let s=+off+1;s<=+off+ +N;s++){const seed=s*7919,team=[0,5,11,2,8,14].slice(0,+n).map(i=>roster[(i+3*s)%roster.length]);const tail=[];
+ const g=new Game({seed,team,hard:1,me:0,host:0,hum:Array.from({length:+n},(_,i)=>i),un,ui:{ask:async()=>({auto:1}),ev:async()=>{}}});
+ const ask=g.ask.bind(g);let same=0,st=-1,since=0;g.ask=async(m,w,d)=>{const a=await ask(m,w,d);if(g.mq.s!==st){st=g.mq.s;since=g.rounds()}if(g.rounds()-since>70&&tail.length<14&&(w==='plan'||w==='dest'||w==='jyRest6'||w==='jyFloor6'))tail.push([g.rounds(),m.i,m.cn,m.cell,w,JSON.stringify(a)?.slice(0,60),'目标',g.step?.n,m.goal,'死',+!!m.dead,'理智',m.san,'锭',m.coin,'票',m.pk.ticket,JSON.stringify(g.rides?.(m)?.slice(0,2))]);return a};
+ const e=await g.run();console.log(n+'人',seed,team.join(),e,'回合',g.rounds(),'阶段',g.mq.s);if(tail.length){console.log(tail.map(x=>x.join(' ')).join('\n'));console.log(JSON.stringify(g.sx.jy?.finale).slice(0,500),'boss',g.map.boss,g.team.map(m=>m.cell+(m.dead?'亡':'')).join())}}})();

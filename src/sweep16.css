@@ -1,0 +1,74 @@
+/* 换界面的黄色斜线 */
+.sweep16,.line16{position:fixed;top:0;height:100%;pointer-events:none;will-change:transform;backface-visibility:hidden}
+.sweep16{z-index:90;overflow:hidden}
+.sweep16>div{position:absolute;top:0;height:100%;overflow:hidden;will-change:transform;background:#0b1014}
+.sweep16 #stage{position:absolute!important;inset:0!important}
+.sweep16 *{pointer-events:none!important}
+.sweep16 *,.sweep16 *::before,.sweep16 *::after{animation:none!important;transition:none!important}
+.line16{z-index:91;width:0}
+.line16 i{position:absolute;top:-1px;bottom:-1px}
+.line16 i:nth-child(1){left:calc(var(--w)*-.36);width:calc(var(--w)*.62);background:linear-gradient(90deg,#ffd800,#ffe500 40%,#fff04a)}
+.line16 i:nth-child(2){left:calc(var(--w)*-.62);width:calc(var(--w)*.262);background:#17151d}
+.line16 i:nth-child(3){left:calc(var(--w)*-.76);width:calc(var(--w)*.055);background:#ffe500}
+.line16 i:nth-child(4){left:calc(var(--w)*.36);width:calc(var(--w)*.045);background:#fff}
+.line16>span{position:absolute;left:0;top:0;width:0;height:100%;transform-origin:0 0}
+.line16.back16>span{transform:scaleX(-1)}
+/* 在玩人数 */
+.crowd16{display:inline-flex;align-items:center;gap:.36em;white-space:nowrap;font-weight:700}
+.crowd16[hidden]{display:none}
+.crowd16>i{width:.56em;height:.56em;margin-right:.14em;border-radius:50%;background:#3fe08a;box-shadow:0 0 0 .18em #3fe08a3d;flex:none}
+.crowd16>b{color:#ffed2f;font-weight:800}
+.footRow16{display:flex;align-items:center;gap:.6em}
+.foot15 .crowd16{font-size:max(11px,.97em);letter-spacing:.02em;line-height:1.32;padding:.34em 1.05em;border-radius:3em;background:#21202abf}
+.foot15 .crowd16>i{margin-left:0}
+.label151 .crowd16{font-size:max(11px,.93em);color:#e9e6ee;line-height:1.3}
+/* 公开招募：进行中的小队 */
+.publicList151{display:flex;flex-direction:column}
+.publicList151>div{flex:none}
+.publicList151 p.no_{text-wrap:balance}
+.publicList151>div:first-child:has(>p.no_:only-child){flex:1 0 auto;display:grid}
+.publicList151 .run16{display:flex;align-items:baseline;gap:.6em;margin:.7em 0 .25em;font:750 max(11px,.93em)/1.3 var(--sans);color:#c6c2cd}
+.publicList151 .run16::after{content:"";order:1;flex:1;height:1px;align-self:center;background:#fff2}
+.publicList151 .run16 i{order:2;font-style:normal;color:#3fe08a}
+.publicList151 .live16{display:flex;align-items:center;gap:.17em;min-height:4.1em;padding:.3em .62em;margin:.28em 0;border-radius:.29em;background:#2e2b35;box-shadow:inset .2em 0 #3fe08a8c}
+.publicList151 .live16 .av{width:3.1em;height:3.1em;background:#201d24;border-radius:.13em;object-fit:cover;filter:saturate(.86)}
+.publicList151 .live16 .av+.av{margin-left:-.68em}
+.publicList151 .live16 span{display:grid;margin:0 .5em;min-width:0}
+.publicList151 .live16 b{font-size:max(13px,1.08em);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.publicList151 .live16 small{font-size:max(11px,.91em);color:#b7b2c0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.publicList151 .live16 em{flex:none;color:#3fe08a;font-size:max(11px,.95em)}
+@media(max-height:575px) and (min-aspect-ratio:23/20){
+ .hall15 .publicList151 .live16{min-height:33px}
+ .hall15 .publicList151 .live16 .av{width:25px;height:25px}
+}
+@media(min-aspect-ratio:23/20) and (max-height:660px){.foot15 .crowd16{font-size:10px}}
+@media(min-aspect-ratio:23/20) and (max-width:740px){.foot15 .crowd16{font-size:9px}}
+@media(max-aspect-ratio:23/20){
+ .footRow16{flex-direction:column;align-items:flex-end;gap:5px}
+ .foot15 .crowd16{font-size:clamp(10px,2.5vw,14px)}
+}
+/* 开场翻牌的卡背靠动画收起来，影子里动画是停的，要直接藏掉 */
+.sweep16 .face151{display:none!important}
+
+/* 地图名牌：平时只留一个色块，敌人留等级和“精英、讨伐目标”这类提醒；指着或点了才显示名字。主线目标、教学关一直显示 */
+.pin.pt .nm16{font:inherit}
+.pins16 .pin.pt:not(.on16):not(.target11):not(.boss) .nm16{display:none}
+.pins16 .pin.pt:not(.on16):not(.target11):not(.foe):not(.boss)>b{padding:3px 4px;clip-path:none;border-radius:4px;opacity:.92}
+.pins16 .pin.pt:not(.on16):not(.target11):not(.foe):not(.boss)>b>i{width:9px;height:9px;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.pins16 .pin.pt.foe:not(.on16):not(.target11)>b{padding-inline:4px 6px;gap:4px}
+.pins16 .pin.on16{z-index:6}
+/* 遭遇窗口里一同参战的邻格敌军 */
+.join16{margin:8px 0;padding:7px 9px 9px;border:1px solid #d92b3a;background:#d92b3a24}
+.join16>p{display:flex;align-items:baseline;gap:9px;margin:0 0 6px;flex-wrap:wrap}
+.join16>p b{color:#ff8791}
+.join16>p small{color:#d9d4e6;font-size:12px}
+.join16 .fl{margin:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:6px}
+.join16 .fo{padding:5px 9px 5px 5px;gap:9px;min-width:0}
+.join16 .fo q{width:40px;height:40px}
+/* 黄底等级牌上的字原来也是黄的，看不见 */
+#stage #box .card lv-b.y{color:#17191b}
+#stage #box .card lv-b.r{color:#fff}
+.xw_ b.b{color:#ff9c8c}.xw_ b.m{color:#ffd76a}.xw_ b.g{color:#7fe0a0}
+/* “正在等谁”的提示条：放在队员卡上面，不再盖住生命和背包 */
+body:not(.buried) #stage #nbar:not(.me){left:50%;bottom:calc(var(--party10) + var(--sab) + var(--foot10) + 30px);max-width:calc(100vw - 16px)}
+@media(max-height:520px) and (orientation:landscape){body:not(.buried) #stage #nbar:not(.me){bottom:calc(var(--party10) + var(--sab) + 14px)}}

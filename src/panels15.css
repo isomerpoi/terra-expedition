@@ -1,0 +1,142 @@
+/* 入场面和按钮共用一个轮廓与命中区域，不占据版面或接收输入。 */
+.home15 .face151{display:none;pointer-events:none}
+.revision15 svg{width:1.28em;height:1.28em;margin-left:.16em}
+.foot15 .revision15:disabled{opacity:1;cursor:default}
+.foot15 .revision15:disabled svg{display:none}
+@media(prefers-reduced-motion:no-preference){
+ .desk15{--kick151:cubic-bezier(.16,.85,.24,1.08);--snap151:cubic-bezier(.12,.72,.17,1)}
+ .desk15.home15{animation:none}
+ .home15 .tile15{animation:return151 .31s var(--snap151) backwards}
+ .left15 .tile15{--slide:-1.3em;--twist:-4deg}
+ .play15 .tile15{--slide:1.3em;--twist:4deg}
+ .home15 .team15,.home15 .store15{animation-delay:.055s}
+ .cap15,.top15{animation:hang151 .29s var(--snap151) backwards}
+ .foot15{animation:base151 .31s var(--snap151) backwards}
+ .introSet151:not(.mask15) .set15{animation:room151 calc(.69s*var(--deck151)) cubic-bezier(.1,.64,.28,1) backwards}
+ .introDeck151 .cap15{animation-delay:calc(.163s*var(--deck151))}
+ .introDeck151 .foot15{animation-delay:calc(.205s*var(--deck151))}
+ .introDeck151 .tile15{animation:land151 calc(.425s*var(--deck151)) var(--kick151) var(--fall) backwards}
+ .data15{--fall:calc(.12s*var(--deck151));--switch:calc(.675s*var(--deck151))}
+ .store15{--fall:calc(.2s*var(--deck151));--switch:calc(1.15s*var(--deck151))}
+ .drill15{--fall:calc(.115s*var(--deck151));--switch:calc(1.28s*var(--deck151))}
+ .start15{--fall:calc(.169s*var(--deck151));--switch:calc(1.32s*var(--deck151))}
+ .team15{--fall:calc(.226s*var(--deck151));--switch:calc(1.39s*var(--deck151))}
+ @keyframes room151{from{scale:1.105;filter:brightness(1.18) saturate(.72)}to{scale:1;filter:none}}
+ @keyframes land151{
+  0%{opacity:0;translate:calc(6 * var(--slide)) 2.4em;rotate:calc(var(--twist)*3.4);scale:.83}
+  49%{opacity:1}
+  74%{translate:calc(-.17 * var(--slide)) -.15em;rotate:calc(var(--twist)*-.38);scale:1.028}
+  100%{translate:0 0;rotate:0deg;scale:1}
+ }
+ @keyframes return151{from{opacity:0;translate:var(--slide) .53em;scale:.965;rotate:var(--twist)}}
+ @keyframes hang151{from{opacity:0;transform:translateY(-70%)}}
+ @keyframes base151{from{opacity:0;transform:translateY(25%)}}
+ .introDeck151 .face151{display:block;position:absolute;z-index:6;inset:-.04em;isolation:isolate;overflow:hidden;background:var(--y);color:#1c1a23;animation:turn151 calc(.34s*var(--deck151)) var(--switch) cubic-bezier(.67,0,.23,1) both}
+ .face151::before,.face151::after,.streak151{position:absolute;content:"";inset:0}
+ .face151::before{background:radial-gradient(circle,#25212d66 .055em,transparent .068em) 0 0/.27em .27em;mask-image:linear-gradient(53deg,black,transparent 80%);z-index:-2}
+ .face151::after{z-index:-1;background:repeating-linear-gradient(132deg,#15121c00 0 .85em,#3425551c .89em 1.2em);mask-image:linear-gradient(-132deg,#000,transparent 73%)}
+ .face151 .streak151{background:linear-gradient(111deg,transparent 32%,#ffffffe6 32.1% 35.7%,transparent 36% 38%,#fff8 38.1% 50%,#fff0 50.5%);width:155%;animation:streak151 calc(.295s*var(--deck151)) calc(var(--switch) - calc(.118s*var(--deck151))) cubic-bezier(.34,.01,.67,1) both}
+ @keyframes turn151{
+  0%{clip-path:polygon(-60% 0,120% 0,120% 100%,-116% 100%)}
+  100%{clip-path:polygon(160% 0,161% 0,161% 100%,103% 100%);visibility:hidden}}
+ @keyframes streak151{from{translate:-78%}to{translate:100%}}
+ .introDeck151 .start15 .face151{background:linear-gradient(157deg,#39363d,#17151b 67%,#22202b)}
+ .start15 .face151::before{background-image:radial-gradient(circle,#f0edff7a .056em,transparent .076em)}
+ .start15 .face151::after{background:repeating-linear-gradient(120deg,#0000 0 1em,#ffffff0f 1.05em 1.36em)}
+ .atlas151{position:absolute;width:95%;height:96%;left:2.5%;top:1%;overflow:visible}
+ .slab151{animation:slab151 calc(.33s*var(--deck151)) calc((.236s + var(--level)*.112s)*var(--deck151)) var(--kick151) both;transform-origin:100px 54px}
+ @keyframes slab151{0%{opacity:0;transform:translate(14px,-156px) scale(.83)}43%{opacity:1}74%{transform:translate(0,5px) scale(1.028,.9)}100%{opacity:1;transform:none}}
+ .road151{stroke-dasharray:427;animation:draw151 calc(.403s*var(--deck151)) calc(.828s*var(--deck151)) ease-out both;filter:drop-shadow(1px 2px 1px #131219)}
+ @keyframes draw151{from{stroke-dashoffset:427}to{stroke-dashoffset:0}}
+ .head151{transform-origin:144px 31px;animation:point151 calc(.203s*var(--deck151)) calc(1.056s*var(--deck151)) var(--kick151) both}
+ @keyframes point151{0%{opacity:0;transform:translate(-31px,23px) scale(.55)}78%{opacity:1;transform:translate(3px,-3px) scale(1.08)}100%{transform:none}}
+ .radar151,.aim151,.flags151,.store15 .face151 .logo15{position:absolute;top:50%;left:50%;translate:-50% -50%;width:94%;overflow:visible}
+ .radar151{animation:dial151 calc(1.08s*var(--deck151)) calc(.235s*var(--deck151)) cubic-bezier(.24,.86,.31,1) both}
+ @keyframes dial151{0%{opacity:0;rotate:-241deg;scale:.29}36%{opacity:1;scale:1.09}100%{rotate:0deg;scale:1}}
+ .aim151{width:45%;animation:bevel151 calc(.41s*var(--deck151)) calc(.415s*var(--deck151)) var(--kick151) both}
+ @keyframes bevel151{from{opacity:0;rotate:-21deg;scale:1.86}60%{opacity:1;scale:.85;rotate:5deg}to{rotate:0deg;scale:1}}
+ .introDeck151 .team15 .face151{background:#fc326a;color:#260d20}
+ .team15 .face151::after{background:repeating-conic-gradient(from -28deg,#ff83a344 0 8deg,transparent 8.3deg 23deg);inset:-21%;mask-image:none;animation:ray151 calc(.933s*var(--deck151)) calc(.4s*var(--deck151)) ease-out both}
+ .flags151{animation:bevel151 calc(.39s*var(--deck151)) calc(.47s*var(--deck151)) var(--kick151) both}
+ .flag151{transform-origin:90px 119px;animation:flag151 calc(.58s*var(--deck151)) calc(.47s*var(--deck151)) ease-out both}
+ .flag151+.flag151{--hand:1}
+ @keyframes flag151{0%{rotate:calc(-59deg * var(--hand,-1));opacity:0}55%{rotate:calc(14deg * var(--hand,-1));opacity:1}100%{rotate:0deg}}
+ @keyframes ray151{from{rotate:-63deg;scale:.1}to{rotate:9deg;scale:1}}
+ .store15 .face151 .logo15{width:78%;top:53%;color:#222027;animation:coin151 calc(.61s*var(--deck151)) calc(.34s*var(--deck151)) var(--kick151) both}
+ @keyframes coin151{0%{opacity:0;rotate:19deg;scale:.2;transform:rotateY(164deg)}60%{opacity:1;rotate:-6deg;scale:1.1;transform:rotateY(-20deg)}100%{transform:none;scale:1;rotate:0deg}}
+ .store15 .face151::after{background:repeating-linear-gradient(128deg,#fff0 0 1.21em,#fff8 1.24em 1.69em,#fff0 1.72em 1.97em,#fff7 1.98em 2.07em);mask-image:none;inset:-20% -50%;animation:rail151 calc(1.07s*var(--deck151)) calc(.215s*var(--deck151)) ease-out both}
+ @keyframes rail151{from{translate:-25%}to{translate:22%}}
+ .introDeck151 .tile15 :is(.label15,.caption15){animation:ink151 calc(.28s*var(--deck151)) calc(var(--switch) + calc(.129s*var(--deck151))) var(--snap151) backwards}
+ .introDeck151 .tile15 .caption15{animation-delay:calc(var(--switch) + calc(.201s*var(--deck151)))}
+ @keyframes ink151{from{opacity:0;clip-path:inset(0 100% 0 0);translate:-.89em}to{clip-path:inset(0 -40% 0 -40%);translate:0}}
+ .introDeck151 .num15,.introDeck151 .cash15 b,.introDeck151 .teach15 b{animation:count151 calc(.315s*var(--deck151)) calc(var(--switch) + calc(.11s*var(--deck151))) var(--kick151) backwards}
+ @keyframes count151{from{opacity:0;translate:0 57%;scale:1.08 .86}to{opacity:1;translate:0;scale:1}}
+ .introDeck151 .mapName15,.introDeck151 .players15 i{animation:stamp151 calc(.23s*var(--deck151)) calc(var(--switch) + calc(.22s*var(--deck151))) var(--kick151) backwards}
+ .introDeck151 .players15 i:nth-child(2){animation-delay:calc(1.695s*var(--deck151))}
+ .introDeck151 .players15 i:nth-child(3){animation-delay:calc(1.77s*var(--deck151))}
+ @keyframes stamp151{from{opacity:0;scale:.3}68%{scale:1.13}to{scale:1}}
+ .introDeck151 .peaks15{animation:summit151 calc(.45s*var(--deck151)) calc(1.372s*var(--deck151)) var(--kick151) backwards}
+ .introDeck151 .teach15 img{animation:portrait151 calc(.39s*var(--deck151)) calc(1.377s*var(--deck151)) var(--snap151) backwards}
+ @keyframes summit151{from{translate:0 93%;scale:1.24}to{translate:0;scale:1}}
+ @keyframes portrait151{from{opacity:0;translate:42%;scale:1.16}to{translate:0;scale:1}}
+ .introDeck151 .signal15{animation:dial151 calc(.48s*var(--deck151)) calc(1.477s*var(--deck151)) ease-out backwards}
+ .introDeck151 .meter15 i{transform-origin:left;animation:meter151 calc(.355s*var(--deck151)) calc(1.335s*var(--deck151)) ease-out backwards}
+ @keyframes meter151{from{scale:.01 1}to{scale:1 1}}
+ .introDeck151 .data15 .crest15{animation:bevel151 calc(.36s*var(--deck151)) calc(.286s*var(--deck151)) var(--snap151) backwards}
+ .introDeck151 .barchart15 path{transform-origin:50% 84px;animation:graph151 calc(.365s*var(--deck151)) calc(.39s*var(--deck151)) var(--kick151) backwards}
+ .introDeck151 .barchart15 path:nth-child(-n+2){animation:trace151 calc(.37s*var(--deck151)) calc(.55s*var(--deck151)) var(--snap151) backwards}
+ @keyframes graph151{from{scale:1 .01;opacity:0}to{scale:1}}
+ @keyframes trace151{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}to{clip-path:polygon(-10% -10%,121% -10%,107% 110%,-10% 110%)}}
+ /* 次级页只做一组短入场。地图标记随同地形移动，避免偏离热点。 */
+ .map15 .terrain15{animation:mount151 .41s var(--snap151) backwards}
+ @keyframes mount151{from{transform:translateY(16%);opacity:.36}}
+ .map15 .miniMap15{animation:relief151 .52s .04s var(--kick151) backwards}
+ @keyframes relief151{from{transform:translateY(14%) scale(.84) rotate(3deg);opacity:0}67%{opacity:1}to{transform:none}}
+ .map15 .miniMap15::before{animation:shade151 .42s .11s var(--snap151) backwards}
+ @keyframes shade151{from{scale:.5;opacity:0}}
+ .map15 .marker15{animation:stamp151 .28s .385s var(--kick151) backwards}
+ .map15 .marker15.north15{animation-delay:.477s}
+ .map15 .marker15 b,.map15 .magnify15{animation:ink151 .26s .523s var(--snap151) backwards}
+ .map15 .intel15,.map15 .region15{animation:enter151 .39s .075s var(--kick151) backwards}
+ .map15 .region15{--offset:-30%;animation-delay:.03s}
+ @keyframes enter151{from{opacity:0;transform:translateX(var(--offset,33%))}}
+ .map15 .art15 img{animation:portrait151 .4s .148s var(--snap151) backwards}
+ .map15 .idx15{animation:count151 .34s .18s var(--kick151) backwards}
+ .map15 .mode15,.map15 .action15{animation:base151 .31s .182s var(--snap151) backwards}
+ .map15 .action15{animation-delay:.235s}
+ .map15 .action15 .path15{animation:point151 .285s .351s var(--kick151) backwards}
+ .mode15 button[aria-pressed="true"] .ic15{animation:stamp151 .21s ease-out backwards}
+ .archive15 .sheet15,.dialog15[open]{animation:sheet151 .34s var(--snap151,cubic-bezier(.17,.76,.14,1)) backwards}
+ @keyframes sheet151{from{opacity:0;transform:translateY(2.5%) scale(.946)}to{transform:none}}
+ .archive15 .decor15{animation:bevel151 .34s .14s var(--kick151) backwards}
+ .archive15 .totals15 dd{animation:count151 .31s .16s var(--snap151) backwards}
+ .archive15 .totals15 dl div:nth-child(even) dd{animation-delay:.223s}
+ .archive15 .medals15,.archive15 .report15{animation:base151 .293s .092s var(--snap151) backwards}
+ .archive15 .tabs15 button[aria-pressed="true"]{animation:tab151 .225s var(--snap151) backwards}
+ @keyframes tab151{from{clip-path:inset(0 85% 0 0)}}
+ .dialog15[open]::backdrop{animation:textOn151 .21s ease-out backwards}
+ .dialog15[open]>header{animation:ink151 .29s .063s ease-out backwards}
+ .desk15 :is(.tile15,.cap15 button,.top15 button,.action15,.revision15,.mode15 button){transition:transform .22s cubic-bezier(.2,.8,.3,1.3),scale .16s,filter .2s,background-color .2s}
+ .desk15 :is(.cap15 button,.top15 button,.action15,.revision15,.mode15 button):active{scale:.95}
+ .home15 :is(.peaks15,.teach15 img,.signal15,.barchart15,.cash15 .logo15,.revision15 svg){transition:scale .29s var(--kick151),translate .29s var(--snap151),rotate .36s var(--snap151)}
+ .home15 .tile15:focus-visible .panel15::after{animation:swipe15 .62s ease-out}
+ @media(hover:hover){
+  .start15:is(:hover,:focus-visible) .peaks15{scale:1.11;translate:0 -2%}
+  .drill15:is(:hover,:focus-visible) .teach15 img{scale:1.07;translate:-3% 2%}
+  .team15:is(:hover,:focus-visible) .signal15{scale:1.1;rotate:120deg}
+  .store15:is(:hover,:focus-visible) .cash15 .logo15{rotate:-12deg;scale:1.1}
+  .data15:is(:hover,:focus-visible) .barchart15{translate:3% -6%;scale:1.075}
+  .home15 .revision15:is(:hover,:focus-visible) svg{rotate:-70deg}
+ }
+}
+/* 矮卡采用等比内接，雷达和旗杆的外圈也保留在面板内。 */
+@media(max-aspect-ratio:23/20){
+ .introDeck151 .store15 .face151 .logo15{height:95%;width:auto;max-width:82%;top:53%}
+}
+@media(max-aspect-ratio:3/4){
+ .introDeck151 .radar151{height:92%;width:auto}
+ .introDeck151 .aim151{height:41%;width:auto}
+ .introDeck151 .flags151{height:94%;width:auto}
+ .introDeck151 .team15 .face151::after{inset:-64% -32%}
+ .introDeck151 .drill15 .face151::after{mask-image:none}
+}

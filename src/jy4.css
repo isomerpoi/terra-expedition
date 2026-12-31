@@ -1,0 +1,84 @@
+/* TE-02 行军标尺和俯瞰图。主界面和北线不注入地标节点。 */
+/* 入境后原行军面板由地下场景收起，读数随当前房间的标题一起显示。 */
+@media(max-width:740px),(max-height:460px){
+ .buried #stage.garden15 .buried-title{gap:10px}
+ .buried #stage.garden15 .buried-title strong{font-size:17px;line-height:1.2;margin-top:1px}
+ .buried #stage.garden15 .buried-path>div{margin-top:3px}
+ .buried #stage.garden15 .buried-path i{width:7px;height:4px}
+}
+#stage.garden15.surveyJY15 :is(#nbar,#toast,#panel7,.pin,.f-pin,.field-pin){visibility:hidden!important}
+
+/* 见字图册。左册列出完整线索，右侧可逐件翻看信物原文。 */
+.jyLeaves3 nav button>span{min-width:0}
+.jyLeaves3 nav button em{font:500 .679em/1.3 var(--sans);opacity:.93;white-space:normal;text-wrap:balance;word-break:keep-all}
+.jyLeaves3 nav button em>span{display:inline;white-space:nowrap}
+.jyLeaves3 nav button[aria-pressed=true] em{opacity:1}
+.jyLeaves3 nav button i{flex:none}
+.jyLeaves3 .jyTrail3{gap:.52em;padding:.8em 1em .95em}
+.jyLeaves3 .jyScene3{flex:1 0 33%}
+.jyLeaves3 .jyTrail3 header p:last-child{font-size:.935em;line-height:1.48;margin:.36em 0 0}
+.jyLeaves3 .jyTrail3 header p.jyAlt4,.chartHeight4{color:#ffda9e;font-size:.795em}
+.jyLeaves3 .jyTrail3 header p.jyAlt4.deep4,.chartHeight4.deep4{color:#82eade}
+.jyChain4{display:flex;align-items:stretch;gap:.32em;flex-wrap:wrap;min-height:2.5em}
+.jyChain4>i{display:grid;align-items:center;color:#e3bb78}
+.jyChain4 button{border:1px solid #7f8e9669;display:flex;align-items:center;background:#152631;color:#fff;gap:.3em;padding:.1em .62em .1em .18em;cursor:pointer}
+.jyChain4 button:is(:hover,:focus-visible,[aria-pressed=true]){background:#324b52;border-color:#ffd991}
+.jyChain4 button span{font-size:.807em;white-space:nowrap;font-weight:700}
+.jyChain4 button.held4{background:#16413e;color:#98ffe0;border-color:#63ccb9}
+.jyChain4 button img.jyToken4,.jyRule4 img.jyToken4{width:2.33em;height:2.33em;object-fit:contain}
+.jyOrigin4{background:#13202b;color:#e4efe9;line-height:1.57;font-size:.86em;padding:.77em 1em;border-inline-start:.14em solid #f3cd87}
+.jyLeaves3 .jyProgress3{position:relative;padding-top:.51em;background:linear-gradient(90deg,#7ce8cc var(--done4),#63748078 var(--done4)) left top/100% 2px no-repeat}
+.jyRule4{display:flex;align-items:center;gap:.34em;color:#ffe0a4;font-weight:bold;font-size:.93em;padding-top:.31em}
+#box .jyFork3 .bs button{display:flex;align-items:center;justify-content:center;gap:.6em;white-space:normal;line-height:1.32}
+#box .jyFork3 .bs button>span{min-width:0;text-align:left}
+#box .jyFork3 .bs button img.jyToken4{object-fit:contain;width:2.44em;height:2.44em;flex:none;background:#25263320}
+#box .jyFork3[data-jy-choice=tale3] .bs,#box .jyMany4 .bs{display:grid;grid-template-columns:1fr;gap:6px}
+#box .jyFork3[data-jy-choice=tale3] .bs .go,#box .jyPledge4 .bs .go{justify-content:flex-start;padding:.47em .93em}
+#box .jyPledge4 .bs .go small{display:block;font:500 .76em/1.4 var(--sans);margin-top:.16em}
+#box .jyPledge4:not(.jyMany4) .bs .go{flex:2.5 1 auto}
+#box .jyPledge4 .bs .go{background:#ffe347;color:#191a24;border-left:3px solid #b48338}
+#stage.garden15 #box .card.jyPledge4 .bs button.go small{color:#46392a}
+#stage.garden15 #box .card.jyMany4 .bs button.go{
+  background:linear-gradient(107deg,#26303e,#343748);color:#fff;border:1px solid #6e6976;border-left:3px solid #e4bd7b;
+  box-shadow:0 2px 2px #13111d50;padding:.52em .88em
+}
+#stage.garden15 #box .card.jyMany4 .bs button.go img{background:#1517258a;border-radius:2px}
+#stage.garden15 #box .card.jyMany4 .bs button.go small{color:#f4dbb2;font-size:.805em}
+#stage.garden15 #box .card.jyMany4 .bs button.go:is(:hover,:focus-visible){background:#ffe141;color:#191a24}
+#stage.garden15 #box .card.jyMany4 .bs button.go:is(:hover,:focus-visible) small{color:#242330}
+@media(max-width:930px),(max-height:600px){
+ .jyLeaves3 nav button em{display:none}
+ .jyLeaves3 .jyTrail3{gap:.42em;padding:.68em}
+ .jyChain4 button img.jyToken4{width:2em;height:2em}
+ .jyChain4 button{padding-inline:.15em .41em}
+ #box .jyFork3 .bs button img.jyToken4{width:1.88em;height:1.88em}
+ #box .jyMany4 .bs{gap:3px}
+ #stage.garden15 #box .card.jyMany4 .bs button.go{padding:.33em .68em}
+ #box .jyMany4 .rw{padding:.5em;margin:3px 0}
+}
+@media(max-height:480px) and (orientation:landscape){
+ #box .card.jyFork3{max-height:94dvh;padding:.8em 1.04em}
+ #box .jyFork3 header img{width:3em;height:3em}
+ #box .jyFork3 header{padding-bottom:.31em}
+ #box .jyFork3 header h3{font-size:1.25em}
+ #box .jyFork3 .bs .go{padding:.37em .61em;min-height:29px}
+ #box .jyFork3 .bs .lv{min-height:30px;padding:.41em}
+ #box .jyFork3 .rw{line-height:1.52;font-size:.9em}
+}
+@media(max-aspect-ratio:1/1){
+ .jyLeaves3 nav button em{display:none}
+ .jyLeaves3 .jyScene3{flex-basis:29%}
+ .jyChain4{gap:.25em}
+ .jyChain4 button span{font-size:.76em}
+ .jyLeaves3 .jyTrail3 header small{font-size:.8em}
+ #box .jyPledge4 .bs{display:grid;grid-template-columns:1fr}
+}
+
+
+/* 瞭望与索车。缩放、拖动只影响取景。联机消息及交互面板仍可按正常时机接管画面。 */
+body:has(#stage.garden15:is(.surveyJY15)) #radio7,
+#stage.garden15.rideJY4 :is(#qar,#news,#feed){
+ visibility:hidden!important;pointer-events:none!important
+}
+#stage.garden15 .chartHeight4{margin-block:.65em}
+#box .jyPledge4 .bs .go small.routeGauge4{color:#54372d;font-size:.74em}

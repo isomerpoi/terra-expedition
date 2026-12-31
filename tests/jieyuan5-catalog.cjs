@@ -1,0 +1,37 @@
+/* 本机图鉴与本局护持分离。加载与浏览器相同的收录函数，存储由内存隔离。 */
+const fs=require('node:fs'),path=require('node:path');
+const {fresh,guard,assert}=require('./jieyuan5-fixture.cjs');
+const root=path.join(__dirname,'..','src');
+const read=k=>fs.readFileSync(path.join(root,k+'.js'),'utf8');
+const code=read('jychest5'),from=code.indexOf('const archiveKey='),to=code.indexOf('const color=');
+assert(from>=0&&to>from);
+const init=Function('localStorage',code.slice(from,to)+';return {collect,collected,archiveKey,local:()=>localOnly}');
+const A=new Map(),store={getItem:k=>A.get(k)||null,setItem:(k,v)=>A.set(k,v)};
+guard(async()=>{
+ const box=init(store),key=box.archiveKey;
+ assert.equal(box.collected().size,0);
+ const {g,b,cast,m,answers}=fresh(),next=fresh();
+ const record=h=>[h.hash(),h.R.get(),jyCover5(h.sx.jy.box5),jyRecovery5(h.sx.jy.box5),JSON.stringify(h.sx.jy)];
+ const before=record(g);
+ box.collect({jy5:false});assert.equal(A.size,0);
+ A.set(key,'{"k":"B_02"}');assert.equal(init(store).collected().size,0);
+ A.set(key,'["B_02","not-a-coin","toString","B_02",null,33]');
+ box.collect(g);assert.equal(box.collected().size,7);assert.equal(A.size,1);
+ assert.deepEqual(record(g),before);assert.deepEqual(record(next.g),before);
+ const third=init(store);
+ await cast();const actual=record(g);assert(b.seen.includes('B_01'));
+ third.collect(g);assert.equal(third.collected().size,8);
+ assert(box.collected().has('B_01'));assert.deepEqual(record(g),actual);
+ answers.jyTake5=d=>({pick:d.offer.findIndex(u=>!box.collected().has(u.coin.k)),put:b.bag.length});
+ await g.jyFind5(m,'拾遗',true);
+ const later=record(g);box.collect(g);assert.equal(third.collected().size,9);
+ assert.deepEqual(record(g),later);box.collect(next.g);assert.deepEqual(record(next.g),before);
+ const no=()=>{throw Error('disabled')},off=init({getItem:no,setItem:no});
+ off.collect(g);assert(off.local());assert.deepEqual([...off.collected()].sort(),[...b.seen].sort());
+ assert.deepEqual(record(g),later);
+ assert(read('desk15').includes('enemies=Object.values(jy?JY_FOES5:FOES)'));
+ assert.equal(Object.keys(JY_FOES5).length,113);
+ assert(read('main').includes('if(g.jy5)Chest5.collect(g)'));
+ assert(!read('sim').includes(key));
+ console.log('PASS 本机钱谱　换局、不同客户端、禁用存储、去重、无效条目、空白钱、113 敌人　hash 与随机流不变');
+});

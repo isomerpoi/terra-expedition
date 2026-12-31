@@ -1,0 +1,74 @@
+/* 表情 */
+.emo16 .face16,[data-emo16] .face16{width:19px;height:19px;display:block;flex:none}
+#panel7 form .emo16{flex:none;width:36px;height:36px;display:grid;place-items:center;padding:0;border:1px solid #514e62;border-radius:7px;background:#22303899;color:#dfe9ee;pointer-events:auto}
+#panel7 form .emo16:hover{color:var(--acid15);background:#403661}
+#panel7.mini form .emo16{width:32px;height:32px}
+body.fight #panel7.mini form{width:188px}body.fight #panel7.mini form .emo16{background:#0f171dd9}
+/* 聊天小窗收着或被挡住时，“小队聊天”旁边单独留一个入口 */
+#radio7>.emo16{display:none}
+#radio7:has(.say7:not([hidden])):has(#panel7[hidden])>.emo16{display:flex}
+body:has(#box.on) #radio7:has(.say7:not([hidden])):has(#panel7.mini)>.emo16,body:has(#side.on) #radio7:has(.say7:not([hidden])):has(#panel7.mini)>.emo16{display:flex}
+#stage #radio7>.emo16,#radio7>.emo16{color:#fff;background:var(--shell15,#151e24ed);border-color:#514e62;border-radius:4px}
+#panel7 .pic16{display:inline-block;height:44px;max-width:120px;width:auto;object-fit:contain;vertical-align:middle;border-radius:5px;margin:1px 0}
+#panel7.full .pic16{height:76px;max-width:190px}
+body.fight #panel7.mini .pic16{height:38px}
+/* 面板 */
+#emo16{position:fixed;z-index:140;width:min(372px,calc(100vw - 16px));box-sizing:border-box;display:flex;flex-direction:column;border:1px solid #6b5f8c;border-radius:6px;background:#1b1925fa;color:#fff;box-shadow:0 16px 44px #000a;overflow:hidden;font:inherit;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;animation:emo16 .15s ease-out}
+@keyframes emo16{from{opacity:0;transform:translateY(-6px)}}
+#emo16 header{display:flex;align-items:stretch;background:#2a263b;flex:none}
+#emo16 header button{border:0;border-radius:0;background:none;color:#c9c4db;font:800 14px/1 var(--sans,inherit);padding:0 15px;height:42px;cursor:pointer}
+#emo16 header [aria-selected=true]{color:#17121e;background:var(--acid15,#ffe500)}
+#emo16 header .x16{margin-left:auto;font-size:22px;width:44px;padding:0;color:#fff}
+#emo16 header button:not([aria-selected=true]):hover{color:#fff;background:#403661}
+/* 网页横屏可能将整个画面旋转 90°。交给滚动区判断方向，避免按设备纵轴拦截手势。 */
+#emo16 .list16{height:min(312px,calc(100vh - 170px));min-height:120px;overflow:auto;overscroll-behavior:contain;padding:8px;scrollbar-width:thin;scrollbar-color:#6b5f8c transparent;touch-action:auto}
+#emo16 h5{margin:6px 2px 6px;font:800 12px/1.2 var(--sans,inherit);color:#b3abd0}
+#emo16 h5:first-child{margin-top:0}
+#emo16 .grid16{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+#emo16 .old16 .grid16{grid-template-columns:repeat(6,1fr)}
+#emo16 .cell16{position:relative;aspect-ratio:1;min-width:0}
+#emo16 [data-send]{position:absolute;inset:0;width:100%;height:100%;padding:4px;border:1px solid transparent;border-radius:6px;background:#ffffff14;display:grid;place-items:center;cursor:pointer;overflow:hidden}
+#emo16 [data-send] .pic16{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;pointer-events:none}
+#emo16 [data-send]:active{transform:scale(.93)}
+#emo16 .miss16{font-size:11px;color:#d8d3e6}
+#emo16 [data-fav]{position:absolute;right:0;top:0;width:24px;height:24px;padding:0;border:0;border-radius:0 6px 0 6px;background:#17131fcc;color:#ddd6ef;font-size:14px;line-height:1;opacity:0;cursor:pointer}
+#emo16 .on16 [data-fav]{opacity:1;color:#ffd84a}
+#emo16 footer{flex:none;padding:7px 11px 8px;font-size:12px;color:#a9a2c2;background:#221f2f}
+@media(hover:hover){#emo16 [data-send]:hover{background:#ffffff2b;border-color:var(--acid15,#ffe500)}#emo16 .cell16:hover [data-fav],#emo16 [data-fav]:focus-visible{opacity:1}}
+@media(pointer:coarse){#emo16 [data-fav]{pointer-events:none;width:18px;height:18px;font-size:12px}}
+@media(max-height:520px){#emo16 header button{height:36px}#emo16 .list16{height:calc(100vh - 128px);max-height:270px}#emo16 footer{padding:4px 11px 5px}}
+/* 气泡 */
+.pop16{position:fixed;z-index:97;box-sizing:border-box;padding:6px;border-radius:12px;background:#1c1926f2;border:2px solid var(--ink);box-shadow:0 8px 24px #0009;pointer-events:none;transform-origin:var(--tip,50%) 100%;animation:pop16 .28s cubic-bezier(.2,1.5,.45,1)}
+.pop16 .pic16{display:block;height:92px;width:auto;min-width:48px;max-width:150px;object-fit:contain}
+.pop16 .miss16{display:block;padding:8px 10px;font-weight:800;color:#fff}
+.pop16>i{position:absolute;left:var(--tip,50%);bottom:-9px;width:14px;height:14px;margin-left:-7px;background:#1c1926;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.pop16.low16{transform-origin:var(--tip,50%) 0}.pop16.low16>i{bottom:auto;top:-9px;border-width:2px 0 0 2px}
+.pop16.bye16{opacity:0;transform:scale(.82);transition:opacity .22s,transform .22s}
+@keyframes pop16{from{opacity:0;transform:scale(.3)}}
+@media(max-width:820px),(max-height:520px){.pop16{padding:4px;border-radius:10px}.pop16 .pic16{height:70px;max-width:118px;min-width:40px}}
+@media(prefers-reduced-motion:reduce){.pop16,#emo16{animation:none}}
+/* 联机大厅的房间里 */
+.hall15 .label151 .emo16{margin-left:auto;display:inline-flex;align-items:center;gap:.4em;padding:.36em .8em;border:1px solid #ffffff2e;border-radius:.3em;background:#37333f;color:#fff;font:800 max(12px,.95em)/1.2 var(--sans)}
+.hall15 .label151 .emo16+small{margin-left:.9em}
+.hall15 .label151 .emo16 .face16{width:1.35em;height:1.35em}
+/* 战斗里：聊天和表情收进工具栏，右上角留给敌人的名牌 */
+#stage #hud #tools .talk16{display:none}
+#stage #hud.net.fight #tools .talk16{display:grid!important;position:relative;justify-items:center;align-content:center;gap:2px;font-size:12px;line-height:1.1}
+#stage #hud.net.fight #tools #lgd{display:none!important}
+#stage #hud #tools .talk16 svg{width:18px;height:18px}
+#tools .talk16 i{position:absolute;top:2px;right:3px;min-width:15px;padding:0 3px;border-radius:9px;background:#ffcf3d;color:#111;font:900 11px/15px M,sans-serif;text-align:center}
+#tools .talk16 i:empty{display:none}
+body.fight #radio7>:not(#panel7),body.fight #panel7.mini{display:none!important}
+.say16{position:fixed;z-index:96;box-sizing:border-box;padding:4px 9px;border-radius:7px;border:2px solid var(--ink);background:#1c1926f5;color:#fff;font-size:14px;line-height:18px;font-weight:700;pointer-events:none;display:flex;align-items:center;overflow:hidden;animation:say16 .2s ease-out}
+.say16 span{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+@keyframes say16{from{opacity:0;transform:scale(.94)}}
+@media(max-width:820px),(max-height:520px){.say16{padding:2px 6px;font-size:12.5px;line-height:15px}}
+@media(max-width:480px) and (orientation:portrait){#stage #hud.net.fight #tools .talk16{width:27px;font-size:11px;gap:1px}#stage #hud #tools .talk16 svg{width:15px;height:15px}#tools .talk16 i{right:0;top:0}}
+/* 名牌让开时指回自己的怪 */
+.hb.e.tie16::before{content:"";position:absolute;left:50%;top:100%;width:2px;height:var(--len16);margin-left:-1px;background:linear-gradient(#ffd9df,#ffd9df66);box-shadow:0 0 3px #1a0f1a;transform-origin:50% 0;transform:rotate(var(--ang16));pointer-events:none}
+/* “蓄力”“携赃逃离”原来是黑底黑字，看着像一条空黑条 */
+#stage #pins .hb.e .ih .it.w{background:#ffe100;color:#17191b}
+#stage #pins .hb.e .ih .it.h{background:#a52a36;color:#fff}
+/* 战斗里行动栏的外框是透明的一大片，空白处把点击放给后面的怪；按钮和卡面照常能点 */
+body.fight #stage #bar.on{pointer-events:none}
+body.fight #stage #bar.on>.pn:not(.command10){pointer-events:auto}

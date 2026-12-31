@@ -1,0 +1,12 @@
+# 素材和打包结果，别提交
+素材/
+素材*/
+missing.txt
+node_modules/
+out/
+pack/
+server/rooms/
+server/workshop-data/
+__pycache__/
+*.pyc
+.DS_Store

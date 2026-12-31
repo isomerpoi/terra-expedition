@@ -1,0 +1,22 @@
+/* 撼山河 · 画面反馈只随这一击存在，不盖住战斗指令。 */
+.suiBurst6{position:absolute;inset:0;z-index:5;pointer-events:none!important;overflow:hidden;background:radial-gradient(ellipse at var(--sx6) var(--sy6),transparent 35%,#39112652);animation:si6Fade calc(800ms * var(--st6)) ease-out both}
+.suiBurst6>div{position:absolute;left:var(--sx6);top:var(--sy6);width:var(--sw6);height:var(--sw6);transform:translate(-50%,-50%) scaleY(.416)}
+.suiBurst6>div>u,.suiBurst6>div>i{display:block;position:absolute;inset:0;border-radius:50%;border:4px solid #f5bc6b;box-shadow:0 0 13px 7px #ffae4dbb,inset 0 0 0 5px #fffdd6;animation:si6Wave calc(.675s * var(--st6)) cubic-bezier(.16,.36,.55,1) both}
+.suiBurst6>div>u:nth-of-type(2){border-color:#dc774e;animation-delay:calc(.095s * var(--st6))}
+.suiBurst6>div>u:nth-of-type(3){animation-delay:calc(.18s * var(--st6))}
+.suiBurst6>div>i{border:none;box-shadow:none;background:repeating-conic-gradient(transparent 0deg 5deg,#ffeac3 5.1deg 6deg,#632b19 6deg 7.1deg,transparent 7.2deg 21deg);clip-path:polygon(46% 0,51% 26%,67% 13%,67% 46%,97% 16%,75% 56%,94% 66%,69% 62%,75% 94%,58% 65%,41% 96%,39% 71%,8% 88%,25% 62%,0 52%,33% 48%,7% 13%,49% 37%);animation-name:si6Dust}
+.suiBurst6>b{position:absolute;top:var(--sy6);left:var(--sx6);display:block;background:#472c22;box-shadow:0 2px 3px #ffdc99;width:var(--size6);height:calc(1.58 * var(--size6));animation:si6Scatter calc(.76s * var(--st6)) ease-out both}
+.suiBurst6>b:nth-child(3n){background:#fff1be}
+.suiBurst6[data-slam6="3"]{background:radial-gradient(ellipse at var(--sx6) var(--sy6),#fffdddbd 0%,transparent 27%,#290f1e96)}
+@keyframes si6Scatter{0%{opacity:0;transform:scale(0)}47%{opacity:1;transform:translate(calc(var(--ix6)*.7),var(--iy6)) rotate(var(--angle6))}100%{opacity:0;transform:translate(var(--ix6),1vh) rotate(-89deg)}}
+@keyframes si6Dust{0%{transform:scale(.15)}60%{opacity:.86;transform:scale(.9)}100%{opacity:0;transform:scale(.95)}}
+@keyframes si6Wave{0%{transform:scale(.2);opacity:.36}22%{opacity:1}100%{transform:scale(1.7);opacity:0}}
+@keyframes si6Fade{0%{opacity:.97}63%{opacity:.82}100%{opacity:0}}
+.hb.inFinal3.giant6{width:clamp(126px,10.25vw,172px)}
+.hb.inFinal3.giant6>span{box-shadow:0 0 0 1px #ffdfad,0 4px 7px #39111b73}
+.hb.inFinal3.giant6 .it{background:#431d29ed;color:#ffe39b}
+.jyStage2:has(canvas[data-unit2="jySui"]):before{filter:saturate(.8) brightness(.59);opacity:1}
+.jyStage2:has(canvas[data-unit2="jySui"]):after{background:linear-gradient(180deg,#2a1724a1,transparent 35%,#22213222)}
+@media(orientation:portrait){.hb.inFinal3.giant6{width:min(112px,26vw)}}
+@media(orientation:landscape) and (max-height:520px){.hb.inFinal3.giant6{width:91px}}
+@media(prefers-reduced-motion:reduce){.suiBurst6{display:none!important}}

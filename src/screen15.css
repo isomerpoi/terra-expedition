@@ -1,0 +1,33 @@
+/* 全屏横屏按钮：主界面顶栏、联机大厅右上角、远征工具栏。 */
+.cap15 .screen15{padding:0 1.22em}
+.cap15 .screen15[aria-pressed="true"]{color:#ffe60f}
+.netHead151 .corner15{position:absolute;z-index:6;top:max(2.5%,var(--sat));right:max(2%,env(safe-area-inset-right));display:grid;place-items:center;width:46px;height:42px;padding:0;color:#fff;background:#36343df2;border:1px solid #ffffff28;border-radius:3px;cursor:pointer}
+.netHead151 .corner15 .ic15{width:22px;height:22px}
+#stage #hud #tools .tool15 svg{width:19px;height:19px}
+#stage #hud.fight #tools .tool15{display:grid!important}
+@media(hover:hover){.netHead151 .corner15:hover{background:#423b4e;color:#ffe927}}
+@media(max-aspect-ratio:23/20){
+ .home15 .cap15 button.screen15{min-width:50px;flex:none}
+ .netHead151 .corner15{top:max(1.72%,var(--sat));right:max(4%,env(safe-area-inset-right));height:40px}
+}
+/* 竖屏手机的工具栏多了一个按钮，收紧间距，最右边的教程按钮不被挤出去。 */
+@media(max-width:480px) and (orientation:portrait){
+ #stage #hud #tb{gap:2px!important}
+ #stage #hud #tools{padding-inline:1px;gap:0}
+ #stage #hud #tools button{min-width:0!important;padding:1px 0!important}
+ #stage #hud #tools button:is(#all,#rcb,#lgd,#rmb,#bk){width:28px}
+ #stage #hud #tools :is(#spd,#snd,.tool15){width:25px}
+ #stage #hud #tools :is(#snd,.tool15) svg{width:17px;height:17px}
+ #stage #hud #tools .g10Entry{width:24px}
+}
+/* 返回通行证 */
+@media(max-aspect-ratio:23/20){
+ .home15 .cap15 button.pass16{min-width:44px;flex:none;padding-inline:0}
+ .home15 .cap15 .pass16 span{display:none}
+ .home15 .cap15:has(.pass16) button:not(.pass16,.sound15,.screen15){padding-inline:.35em;gap:.4em}
+ .home15 .cap15:has(.pass16) button:is(.sound15,.screen15){min-width:44px;padding-inline:0}
+}
+/* 画面被系统收走又没有还回来 */
+.lost16{position:fixed;z-index:9999;left:50%;top:max(12px,env(safe-area-inset-top));transform:translateX(-50%);display:flex;gap:14px;align-items:center;max-width:min(560px,calc(100vw - 24px));box-sizing:border-box;padding:11px 12px 11px 16px;background:#1a222bf5;color:#eef4f7;border-left:4px solid #ffe100;box-shadow:0 6px 26px #0008}
+.lost16 p{margin:0;font-size:14px;line-height:1.45}.lost16 b,.lost16 small{display:block}.lost16 small{font-size:12px;color:#aebcc6}
+.lost16 button{flex:none;min-height:44px;padding:0 16px;border:0;background:#ffe100;color:#15191d;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}

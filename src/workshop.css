@@ -1,0 +1,358 @@
+/* 工坊台嵌在主桌。筒灯、切边与面板层级沿用主桌，按钮和输入只在工坊生效。 */
+.desk15 .ws-door{position:absolute;left:44%;bottom:5.6%;width:19em;height:5.25em;display:flex;align-items:center;justify-content:flex-end;padding:0 1.22em 0 0;background:linear-gradient(110deg,#8555fd,#5924d8 65%,#572fb2);border:.31em solid #24202b;border-radius:.62em;color:white;transform:translateX(-50%) rotate(-3deg);box-shadow:0 -.2em 0 #847e89,.26em .48em 0 #393144,.38em .74em 1em #1a0e335c,inset 0 .1em #fff5;transition:scale .2s;isolation:isolate;animation:appear15 .45s .1s backwards}
+.ws-door img{position:absolute;width:58%;left:-8%;top:50%;transform:translateY(-52%);pointer-events:none;filter:drop-shadow(0 .38em .25em #19053480)}
+.ws-door span{position:relative;text-align:right;display:grid}.ws-door span small{letter-spacing:.2em;font:bold .81em/1.3 M,sans-serif;color:#e1d5ff}.ws-door span b{font:900 1.73em/1.13 var(--sans);white-space:nowrap}.ws-door .arr15{color:#ffe300}.ws-door:hover{scale:1.03}.ws-door:active{scale:.98}
+@media(max-aspect-ratio:1/1){.desk15 .ws-door{left:auto;right:5%;bottom:calc(44em + var(--sab));width:18em;height:5.4em;transform:rotate(3deg);z-index:3}}
+.desk15.atelier15{
+ --rail:clamp(305px,26vw,480px);--g:clamp(9px,1.55vw,30px);--cap:clamp(62px,9vh,96px);--base:clamp(56px,8.6vh,90px);
+ --ink:#22202a;--violet:#6326ed;--ice:#e8e8ea;--c:clamp(13px,1.1vw,19px);--tap:clamp(40px,3.12vw,58px);
+ color:var(--ink);font:600 var(--c)/1.42 var(--sans);text-align:left;letter-spacing:.015em;
+ background:radial-gradient(ellipse at 38% 47%,#f9fafa 2%,#dedfea 52%,#b0aec1 100%);animation:popIn15 .28s ease-out;
+}
+.atelier15:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.42;background:repeating-linear-gradient(13deg,#49405519 0 1px,transparent 1px 44px),repeating-linear-gradient(-77deg,#49405519 0 1px,transparent 1px 44px);mask-image:linear-gradient(#0007,#000 70%,#0004)}
+.atelier15:after{content:"";position:absolute;inset:auto auto -6vw -1vw;transform:rotate(-7deg);width:54vw;height:8vw;background:repeating-linear-gradient(120deg,#292631 0 12px,#ffe306 12px 24px);opacity:.2;z-index:-1}
+.atelier15 :is(h2,h3,h4,p){margin:0}.atelier15 button{font:inherit;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.4em;cursor:pointer;min-height:var(--tap);flex:none;min-width:var(--tap);padding:.45em .92em;background:linear-gradient(165deg,#fff,#efeff3);border-radius:5px;border:1px solid #fff;border-bottom:2px solid #aaa8b5;box-shadow:0 2px 0 #29273920,0 3px 8px #26203815;color:#27242e;line-height:1.3;transition:transform .15s ease,filter .15s ease;overflow-wrap:anywhere}
+.atelier15 button.square{padding:0;width:var(--tap);font-size:1.28em}
+.atelier15 :is(button.dark,button.back,button.on){background:#282631;color:white;border-color:#494652 #272431 #13121b}
+.atelier15 button.on{box-shadow:inset 0 -3px #ffe300,0 2px 5px #170e3036}
+.atelier15 button.yellow{background:linear-gradient(160deg,#ffec30,#ffe100);color:#201e25;border-color:#fff369 #ffec40 #c39c0b;font-weight:900}
+.atelier15 button.purple{background:linear-gradient(150deg,#8951ff,#6027eb);border-color:#9765ff #6129e8 #4017a9;color:#fff}
+.atelier15 button.pink{background:#f03c8a;color:white;border-color:#fc63ac #f03c8a #b31259}
+.atelier15 .warn{color:#bd1b55}.atelier15 button.done{color:#157559}
+.atelier15 button:disabled{opacity:.55;cursor:default;box-shadow:none}
+@media(hover:hover){.atelier15 button:not(:disabled):hover{filter:brightness(1.08);transform:translateY(-2px);outline:2px solid #7c45fb70}}
+.atelier15 button:active:not(:disabled){transform:translateY(1px) scale(.975)}
+.atelier15 svg{width:1.55em;height:1.55em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.atelier15 :is(.ws-top,.ws-row,.ws-foot,.ws-entry,.ws-cats,.ws-filters){display:flex;align-items:center;gap:.58em}
+.atelier15 .ws-top{position:absolute;z-index:2;top:var(--sat,0);left:var(--g);right:var(--g);height:var(--cap)}
+.atelier15 .ws-top>span{font-size:.88em;opacity:.78;max-width:25%}
+.atelier15 .ws-title{flex:1;min-width:0;display:flex;flex-direction:column;padding:.15em .55em;line-height:1.16}
+.atelier15 .ws-title i,.atelier15 .ws-stamp,.atelier15 .ws-sub{font:800 .79em/1.4 M,var(--sans);letter-spacing:.15em;color:#645e7b}
+.ws-title b{font-size:1.45em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.atelier15 .ws-bench{position:absolute;inset:calc(var(--cap) + var(--sat,0px)) calc(var(--rail) + var(--g)) calc(var(--base) + var(--sab,0px)) 0;isolation:isolate}
+.ws-bench canvas{touch-action:none;cursor:grab;filter:drop-shadow(6px 15px 12px #2419364f);outline:0}
+.ws-bench canvas:active{cursor:grabbing}
+.atelier15 .ws-drag{position:fixed;z-index:30;left:12px;top:-2.6em;padding:.56em 1em;color:#fff;background:#302639ed;pointer-events:none;border-radius:5px;border-bottom:3px solid var(--y);box-shadow:0 6px 16px #1a0b3a42}
+.atelier15 .ws-panel [draggable=true]{cursor:grab;touch-action:pan-y}
+.atelier15 .ws-panel [draggable=true] :is(img,svg,span){pointer-events:none}
+.atelier15:has(.ws-dia[open]) .ws-bench canvas{filter:none}
+.atelier15:has(.ws-dia[open]) .ws-bench{pointer-events:none}
+#stage:has(.atelier15){touch-action:auto}
+.atelier15 .ws-hero{background-size:contain;background-repeat:no-repeat;background-color:#e1dfe9}
+.ws-lens{position:absolute;left:var(--g);bottom:4%;display:grid;gap:.42em}
+.atelier15 .ws-lens button{background:#26232edb;color:#fff;border-color:#fefeff6b #fff2 #110c20;backdrop-filter:none}
+.atelier15 .ws-hint{position:absolute;bottom:1%;left:50%;transform:translateX(-50%);width:max-content;max-width:70%;text-align:center;padding:.44em 1em;font-size:.9em;color:#fff;background:#25232fe8;border-radius:4px;pointer-events:none}
+.atelier15 .ws-foot{position:absolute;bottom:max(var(--sab,0px),7px);height:calc(var(--base) - 9px);left:var(--g);right:calc(var(--rail) + var(--g));justify-content:center;overflow-x:auto;scrollbar-width:none;white-space:nowrap;padding:3px 0}
+.atelier15 .ws-foot b{flex:none}
+.atelier15 .ws-foot button{flex-shrink:0}
+.ws-editor .ws-panel .ws-note{border-left:3px solid #7147f5}
+.ws-editor .ws-panel .ws-note h4{margin:.44em 0;border-left:none;padding:0}
+.ws-editor .ws-panel .ws-note .ws-row{margin:.36em 0}
+.atelier15 .ws-panel,.atelier15 .ws-detail,.atelier15 .ws-dia{background:linear-gradient(151deg,#fff 7%,#f5f4f7 48%,#dedee6 96%);border:2px solid #fffe;border-radius:9px;color:var(--ink);box-shadow:0 3px 0 #938f9c,1px 6px 1px #555160,2px 14px 25px #31244338}
+.atelier15 .ws-panel{position:absolute;right:var(--g);top:calc(var(--cap) + var(--sat,0px));bottom:calc(var(--g) + var(--sab,0px));width:var(--rail);padding:1em;overflow:auto;overscroll-behavior:contain}
+.atelier15 :is(.ws-panel,.ws-body,.ws-list,.ws-tabs,.ws-cats,.ws-feed,.ws-filters){touch-action:pan-y;scrollbar-color:#8e8a9c transparent;scrollbar-width:thin}
+.atelier15 .ws-row{margin:.7em 0;flex-wrap:wrap;gap:.48em}
+.atelier15 .ws-row button{padding-inline:.65em}
+.atelier15 .grow{flex:1;min-width:0}
+.atelier15 .block{display:flex;width:100%;justify-content:flex-start;text-align:left;margin:.51em 0;flex-wrap:wrap;gap:.25em .44em}
+.atelier15 .block small{width:100%;opacity:.8;font-size:.82em}
+.atelier15 h3{display:flex;align-items:center;justify-content:space-between;gap:.3em;font-size:1.3em;letter-spacing:.02em;line-height:1.27;margin:.25em 0 .68em;overflow-wrap:anywhere}
+.atelier15 h3 small{font-size:.66em;color:#6f6981}.atelier15 h4{font-size:1em;margin:1.1em 0 .53em;border-left:4px solid #7535f2;padding-left:.54em}
+.atelier15 p{font-size:.94em;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;font-weight:500;margin:.6em 0 .85em}
+.atelier15 .ws-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.48em}
+.atelier15 .ws-grid .tile{flex-direction:column;font-size:.92em;min-height:4.6em;gap:.28em;padding:.54em .12em}
+.ws-grid .tile svg{width:2.02em;height:2em;stroke-width:1.75}
+.ws-grid .tile:not(.on) svg{color:#5b3bc2}
+.ws-grid .tile:not(.on):is([data-wa$=grass],[data-wa$=forest],[data-wa$=camp]) svg{color:#2a9175}
+.ws-grid .tile:not(.on):is([data-wa$=water],[data-wa$=snow]) svg{color:#1784bd}
+.ws-grid .tile:not(.on):is([data-wa$=foe],[data-wa$=elite],[data-wa$=boss]) svg{color:#d83b65}
+.ws-grid .tile:not(.on):is([data-wa$=sand],[data-wa$=cache]) svg{color:#bd7820}
+.ws-grid .tile img{height:3.4em;max-width:100%;object-fit:contain}
+.ws-grid .tile span{max-width:100%;overflow-wrap:anywhere}
+.ws-note{padding:.6em .72em;border-radius:4px;background:#e4e2ec;margin:0 0 .75em}
+.ws-note h4{margin:.35em 0}.ws-note .ws-row{margin:.35em 0}
+.ws-entry{margin:.45em 0}.ws-entry button.grow{align-items:flex-start;flex-direction:column;text-align:left}
+.atelier15.ws-editor .ws-bench{left:calc(4.95em + var(--g))}
+.atelier15 .ws-tabs{position:absolute;left:var(--g);top:var(--cap);bottom:var(--base);display:flex;flex-direction:column;gap:.5em;width:4.7em;overflow-y:auto;padding:.28em;scrollbar-width:none}
+.atelier15 .ws-tabs button{flex:1;flex-direction:column;max-height:6.1em;min-height:3.9em;padding:.27em .2em;gap:.21em}
+.atelier15 .ws-tabs button.on svg{color:var(--y)}
+.atelier15 .ws-rack{position:absolute;left:var(--g);top:calc(var(--cap) + var(--sat,0px));width:var(--rail);bottom:var(--g);display:flex;flex-direction:column}
+.atelier15 .ws-cats{gap:3px;padding:4px;border-radius:6px;background:#24212c;box-shadow:1px 3px #12111a}
+.atelier15 .ws-cats button{flex:1;padding:.44em 0;border:none;background:none;color:white;box-shadow:none}
+.atelier15 .ws-cats button.on{background:var(--y);color:#241e29;font-weight:900}
+.atelier15 .ws-filters{margin:.8em 0 .42em}
+.ws-filters[hidden]{display:none!important}
+.atelier15 .ws-filters select{width:36%}
+.atelier15 .ws-list{flex:1;overflow:auto;padding:.45em .46em .65em .37em}
+.atelier15 .ws-slip{display:flex;gap:.88em;width:99%;text-align:left;justify-content:flex-start;line-height:1.28;margin:.16em 0 .94em;padding:1.04em .82em;border-top:2px solid #fff;box-shadow:0 3px #8c8795,0 5px #595661,1px 7px 9px #2a243630;transform:rotate(-.64deg)}
+.atelier15 .ws-slip i{font:800 1.55em M,sans-serif;letter-spacing:-.02em;color:#847b9e}
+.atelier15 .ws-slip span{display:grid;flex:1;min-width:0}
+.atelier15 .ws-slip small{font-size:.84em;opacity:.78;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.atelier15 .ws-slip strong{font-size:1.32em;letter-spacing:.025em;margin:.2em 0;overflow-wrap:anywhere}
+.atelier15 .ws-slip svg{width:2.38em;height:2.38em;opacity:.7}
+.atelier15 .ws-slip.on{background:linear-gradient(124deg,#332d41,#201c29 70%,#6637be);border-color:#686270 #26232e #18151e;border-left:.45em solid var(--y);box-shadow:0 3px #191622,0 5px #44404d,1px 9px 12px #2a243642;transform:rotate(.7deg)}
+.atelier15 .ws-slip.on :is(i,svg){color:#ffeb28;opacity:1}
+.atelier15 .ws-muted{font-size:.87em;color:#645f74}
+.atelier15.ws-gallery{--rail:clamp(318px,28vw,525px);--detail:clamp(168px,24vh,270px)}
+.ws-gallery .ws-bench{left:calc(var(--rail) + var(--g) * 2);right:0;bottom:calc(var(--detail) + var(--g));top:calc(var(--cap) * .86)}
+.atelier15 .ws-stamp{position:absolute;right:var(--g);top:3%;pointer-events:none;font-size:.7em}
+.ws-gallery .ws-bench.still{background:var(--workshop) center / contain no-repeat}
+.ws-bench.still :is(canvas,.ws-stamp,.ws-lens){visibility:hidden}
+.atelier15 .ws-detail{position:absolute;left:calc(var(--rail) + var(--g) * 2.4);bottom:calc(var(--g) + var(--sab,0px));right:calc(var(--g) * 1.4);padding:1.2em 1.65em 1em;min-height:var(--detail);max-height:42%;overflow:auto;border-left:7px solid var(--violet)}
+.atelier15 .ws-detail h2{font-size:1.95em;letter-spacing:.02em;line-height:1.3;margin-top:.1em;overflow-wrap:anywhere}
+.atelier15 .ws-detail p{margin:.32em 0 .77em;color:#544f63}
+.atelier15 .ws-detail .ws-row{margin:.52em 0 0}
+.atelier15 .ws-detail .ws-row button{min-height:calc(1.18 * var(--tap))}
+.atelier15 .ws-toast{position:absolute;bottom:13%;left:50%;transform:translateX(-50%);max-width:88%;width:max-content;z-index:20;background:#211d2ae8;color:#fff;padding:.82em 1.5em;box-shadow:0 4px 18px #231a4238;border-left:4px solid var(--y);overflow-wrap:anywhere;border-radius:5px;pointer-events:none}
+.atelier15 .ws-dia{position:fixed;inset:0;margin:auto;max-height:90dvh;max-width:94vw;width:min(33em,94vw);padding:0;overflow:hidden;font:inherit}
+.atelier15 .ws-dia[open]{display:flex;flex-direction:column;animation:ws-rise .2s both}
+.atelier15 .ws-dia:has(.ws-split){width:min(67em,96vw)}
+.ws-dia::backdrop{background:#100d2075;backdrop-filter:none}
+.atelier15 .ws-dia>header,.atelier15 .ws-dia>footer{position:relative;display:flex;align-items:center;justify-content:space-between;flex:none;gap:1em;padding:.68em 1.25em;background:#24212c;color:white;border-bottom:3px solid var(--y)}
+.atelier15 .ws-dia>header strong{font-size:1.26em}.atelier15 .ws-dia>footer{background:#d6d5e0;color:inherit;border:none;justify-content:flex-end}
+.atelier15 .ws-dia>footer button{min-width:45%}
+.ws-dia .ws-body{padding:1em 1.3em 1.35em;overflow:auto;overscroll-behavior:contain}
+.ws-dia[data-title="事件编排"] .ws-body{background:linear-gradient(135deg,#cecbdc,#e5e3ec 52%,#d5d0df)}
+.ws-dia[data-title="事件编排"] .ws-col{background:#f4f3f7;padding:.77em .95em;border-radius:6px;box-shadow:0 2px #a19baa,0 5px 10px #3129432b}
+.ws-dia[data-title="事件编排"] .ws-col>h4{color:#fff;background:linear-gradient(120deg,#302d37,#19171f);margin:-.77em -.95em .8em;padding:.71em 1em;border-left:6px solid #ffe400;border-radius:6px 6px 0 0}
+.ws-dia[data-title="事件编排"] .ws-col:nth-child(2)>h4{border-color:#9050ff}
+.ws-dia[data-title="事件编排"] .ws-branch{position:relative;margin-top:1.18em;border-color:#259077;background:#dcedea}
+.ws-dia[data-title="事件编排"] .ws-branch+.ws-branch{border-color:#e53972;background:#f3e0e8}
+.ws-dia[data-title="事件编排"] .ws-branch:before{content:"";position:absolute;top:-1em;left:20%;height:1em;border-left:2px solid #827993}
+.ws-dia[data-title="事件编排"] .ws-branch h4{font-size:1.12em}
+.atelier15 .ws-split{display:grid;grid-template-columns:4fr 5fr;gap:1.24em}
+.atelier15 .ws-col{min-width:0}
+.atelier15 .ws-branch{margin:.65em 0;padding:.68em .92em;background:#e4e1ec;border-radius:6px;border-left:4px solid var(--violet)}
+.atelier15 .ws-branch h4{margin:.1em 0;border:none;padding:0}.atelier15 label{display:block;font-size:.95em;color:#534d64;margin:.55em 0 .8em}
+.atelier15 :is(input,textarea,select){font:inherit;display:block;margin:.27em 0 0;min-height:var(--tap);background:#fffffff5;border:1px solid #b5b1c4;width:100%;min-width:0;border-radius:4px;padding:.48em .65em;box-shadow:inset 0 2px 3px #201a3312;color:var(--ink);user-select:text;-webkit-user-select:text;touch-action:auto;resize:vertical}
+.atelier15 :is(input,textarea,select):focus{outline:2px solid #7742ff;outline-offset:0;box-shadow:none}
+.atelier15 textarea{min-height:5em}.atelier15 input[hidden]{display:none}
+.atelier15 input.ws-code{font:800 1.5em monospace;letter-spacing:.08em;text-align:center}
+.ws-hero,.ws-station{position:relative;display:flex;align-items:flex-end;background:var(--workshop) center 50% / cover,#b8b4c6;height:10em;padding:.6em;border-radius:6px}
+.ws-hero.host,.ws-station.host{background-image:var(--director)}
+.ws-hero strong,.ws-station>div{display:block;font-size:1.2em;max-width:100%;color:white;background:#231f2ced;border-left:.34em solid var(--y);padding:.27em .8em;overflow-wrap:anywhere}
+.atelier15 .ws-station{position:absolute;top:var(--cap);left:var(--g);right:calc(var(--rail) + 2 * var(--g));bottom:var(--g);height:auto;background-size:contain;background-repeat:no-repeat;background-color:transparent}
+.atelier15.ws-play{--rail:clamp(325px,29vw,545px)}
+.ws-member,.ws-active{display:flex;align-items:center;gap:.72em;padding:.53em;border-radius:5px;background:linear-gradient(120deg,#363240,#211e29);color:#fff;margin:.67em 0;border-bottom:3px solid #171422}
+.ws-member.vacant{background:#e1dfe9;color:#655f70;border:1px dashed #aaa6b9}
+.ws-member b{color:#ffe620}.ws-member.vacant b{color:#837d92}
+.ws-face,.ws-member.vacant svg{flex:none;display:block;width:4.45em;height:4.45em;object-fit:contain;filter:drop-shadow(0 3px 4px #24133e3d)}
+.ws-member>div,.ws-active>div{display:flex;flex-direction:column;flex:1;min-width:0;overflow-wrap:anywhere}
+.ws-member strong,.ws-active b{font-size:1.24em}
+.ws-member small,.ws-active small{opacity:.85}
+.ws-feed p{padding:.4em .7em;border-left:3px solid #7953d6;background:#fefefe7d;margin:.32em 0}
+.ws-enemies{display:flex;gap:.45em;flex-wrap:wrap}
+.ws-enemies span{display:grid;justify-items:center;flex:1;padding:.27em;font-size:.88em;background:#e8e4ee;border-radius:4px}
+.ws-enemies b{color:#a51448}
+.ws-story{padding:.91em .83em;margin-bottom:.65em;background:#e9e4f6;border-top:4px solid var(--violet)}
+.ws-story h3{font-size:1.26em;margin:.19em 0}.ws-story p{margin:.36em 0 .23em}
+.ws-master .ws-panel{border-top:4px solid #f73b88}
+.ws-master .ws-hero{height:8em}
+.ws-dice{position:absolute;left:50%;top:12%;transform:translateX(-50%);pointer-events:none;white-space:nowrap}
+.ws-dice div{display:flex;align-items:center;gap:.37em;padding:.7em 1em;background:#1f1e2bd9;color:#fff;border-radius:5px;animation:ws-roll 3.4s both}
+.ws-dice b{display:grid;place-items:center;background:#7d7398;border-radius:5px;border-bottom:4px solid #443d56;width:1.75em;height:1.75em;font-size:1.38em;animation:ws-rise .39s ease-out calc(.055s * var(--i)) backwards}
+.ws-dice b.hit{background:var(--y);border-color:#b58f15;color:#2a2433}
+@keyframes ws-roll{0%{opacity:0}8%,85%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes ws-rise{from{opacity:.3;transform:translateY(18px) scale(.97)}}
+@media(max-width:1100px),(max-height:620px){
+ .desk15.atelier15{--tap:36px;--rail:clamp(252px,30vw,335px);--c:13px;--g:10px;--cap:55px;--base:48px}
+ .atelier15.ws-gallery{--detail:146px;--rail:clamp(268px,31vw,362px)}
+ .atelier15 button{padding:.41em .68em}.atelier15 .ws-panel{padding:.7em}
+ .atelier15 .ws-top,.atelier15 .ws-row,.atelier15 .ws-foot{gap:5px}
+ .atelier15 .ws-foot{justify-content:safe center;touch-action:pan-x;bottom:5px}
+ .atelier15 .ws-detail{padding:.8em 1em}.atelier15 .ws-detail h2{font-size:1.64em}
+ .atelier15 .ws-slip{padding:.7em .5em;font-size:.96em}
+ .atelier15 .ws-detail .ws-row button{min-height:var(--tap)}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .desk15.atelier15{--c:12px;--tap:33px;--cap:44px;--base:42px;--g:8px;--rail:clamp(220px,31.5vw,315px)}
+ .atelier15.ws-gallery{--detail:102px}
+ .atelier15 .ws-title b{font-size:1.21em}.atelier15 .ws-title i{font-size:.7em}
+ .atelier15 .ws-top>span{display:none}
+ .atelier15 .ws-detail{padding:.39em .75em .55em;left:calc(var(--rail) + 2 * var(--g));max-height:40%}
+ .atelier15 .ws-detail h2{font-size:1.3em;display:inline;margin-right:1em}
+ .atelier15 .ws-detail .ws-sub{float:right;font-size:.79em;max-width:46%;letter-spacing:0}
+ .atelier15 .ws-detail p{margin:.19em 0;line-height:1.34}
+ .atelier15 .ws-detail .ws-row{margin-top:.28em}
+ .atelier15 .ws-tabs{gap:3px;width:4.4em;padding:.2em}
+ .atelier15 .ws-tabs button{min-height:3.28em;height:auto;padding:.15em;font-size:.93em}
+ .atelier15 .ws-tabs svg{height:1.3em}
+ .atelier15 .ws-filters{margin:.38em 0 0}
+ .atelier15 .ws-slip{margin:.1em 0 .7em;padding:.52em .68em;gap:.68em}
+ .atelier15 .ws-slip strong{margin:.08em 0;font-size:1.2em}
+ .atelier15 .ws-lens{bottom:6%;gap:3px}
+ .atelier15 .ws-lens button{font-size:1.12em}
+ .atelier15 .ws-hint{font-size:.93em;padding:.26em .63em}
+ .atelier15 .ws-foot button{padding:.3em .56em}
+ .atelier15 .ws-dia>header,.atelier15 .ws-dia>footer{padding:.35em .72em}
+}
+@media(max-aspect-ratio:1/1){
+ .desk15.atelier15{--c:clamp(12px,3.25vw,16px);--tap:clamp(36px,9vw,47px);--cap:calc(54px + var(--sat,0px));--g:2.6vw;--base:calc(51px + var(--sab,0px));--split:49%;--rail:auto}
+ .atelier15 .ws-top{gap:4px;padding-top:var(--sat,0px);top:0}
+ .atelier15 .ws-top>span,.atelier15 .ws-title i,.ws-editor .ws-title,.ws-editor .ws-top [data-wa=more]+span{display:none}
+ .atelier15 .ws-title{padding:0 2px}.atelier15 .ws-title b{font-size:1.12em}
+ .atelier15 .ws-top button{font-size:.94em;padding:.35em .64em}
+ .atelier15 .ws-top .square{font-size:1.25em}
+ .atelier15.ws-editor .ws-top{justify-content:space-between}
+ .atelier15 :is(.ws-bench,.ws-station),.atelier15.ws-editor .ws-bench,.atelier15.ws-gallery .ws-bench{left:0;right:0;top:var(--cap);bottom:calc(100% - var(--split))}
+ .atelier15 .ws-station{padding:var(--g)}
+ .atelier15 .ws-lens{gap:4px;bottom:12%}
+ .atelier15 .ws-hint{bottom:2%;max-width:79%}
+ .atelier15 .ws-panel{width:auto;left:var(--g);right:var(--g);top:calc(var(--split) + 5px);bottom:var(--base);padding:.75em .86em}
+ .atelier15 .ws-panel.ws-prepare{bottom:var(--g)}
+ .atelier15.ws-editor .ws-panel{top:calc(var(--split) + var(--tap) + 9px)}
+ .atelier15 .ws-foot{left:var(--g);right:var(--g);bottom:var(--sab,0px);height:49px;justify-content:safe center;touch-action:pan-x;gap:4px}
+ .atelier15 .ws-foot button{padding:.4em .48em}
+ .atelier15 .ws-tabs{left:var(--g);right:var(--g);width:auto;height:calc(var(--tap) + 8px);flex-direction:row;top:var(--split);bottom:auto;gap:.26em;padding:2px}
+ .atelier15 .ws-tabs button{flex:1;flex-direction:row;font-size:.94em;min-height:var(--tap);padding:0;gap:.16em}
+ .atelier15 .ws-tabs svg{width:1.27em;height:1.27em}
+ .atelier15 .ws-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .atelier15 .ws-split{grid-template-columns:1fr;gap:.25em}
+ .atelier15 :is(input,textarea,select){font-size:16px}
+ .atelier15.ws-gallery{--split:42%;--detail:clamp(146px,22.8vh,190px)}
+ .atelier15 .ws-rack{width:auto;top:calc(var(--split) + var(--detail) + 11px);left:var(--g);right:var(--g);bottom:var(--sab,0px)}
+ .atelier15 .ws-detail{top:var(--split);bottom:auto;left:var(--g);right:var(--g);max-height:var(--detail);height:var(--detail);padding:.8em 1em}
+ .atelier15 .ws-detail h2{font-size:1.48em}
+ .atelier15 .ws-detail p{font-size:.99em;line-height:1.5}
+ .atelier15 .ws-filters{margin:.14em 0 0}
+ .atelier15 .ws-slip{padding:.58em .75em;margin-bottom:.66em}
+ .atelier15 .ws-stamp{top:0;font-size:.68em}
+ .atelier15 .ws-detail .ws-row{flex-wrap:nowrap}
+ .atelier15 .ws-detail .ws-row button{padding-inline:.47em}
+ .atelier15 .ws-cats{padding:2px}
+}
+@media(max-width:365px){
+ .atelier15 .ws-top .ws-title,.atelier15 .ws-tabs svg{display:none}
+ .atelier15 .ws-top{justify-content:space-between}
+ .atelier15 .ws-top button{font-size:11px;padding-inline:.45em}
+ .atelier15 .ws-top button.square{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.atelier15 *, .desk15 .ws-door{animation-duration:.001ms!important;transition:none!important}}
+/* 工坊的制图区复用主舞台。触摸命中面与 GL 画布在同一屏幕坐标系。 */
+#stage.ws-native.front15 :is(#gl,#px,#map,#pins){visibility:visible!important}
+#stage.ws-native :is(.studio15,.atelier15:before,.atelier15:after){display:none}
+#stage.ws-native .desk15.atelier15{background:linear-gradient(180deg,#13112885,transparent 14%,transparent 85%,#10122499)}
+#stage.ws-native .ws-bench canvas{display:block;position:absolute;inset:0;width:100%;height:100%;filter:none}
+#stage.ws-native #pins{pointer-events:none}
+#stage.ws-native .ws-hint,#stage.ws-native .ws-stamp{background:#191927dc;color:#faf8ff;padding:.5em .8em;border-left:4px solid #ffe100;pointer-events:none}
+#stage.ws-native .ws-panel{background:linear-gradient(144deg,#f6f6f9f5,#e2e1eafa);border-top:4px solid #ffe100}
+#stage.ws-native .ws-title{color:white;text-shadow:0 1px 6px #1a142f}
+#stage.ws-native .ws-title i{color:#ffe100}
+#stage.ws-native .ws-top>span{color:white;background:#181720cb;padding:.3em .5em}
+.ws-size{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:.65em}
+.ws-slot{cursor:pointer;border-bottom:2px solid #ffe100}
+.ws-slot:after{content:'切换';font-size:11px;color:#ffe100}
+#stage .ws-control{position:absolute;z-index:71;right:max(8px,env(safe-area-inset-right));top:24%;pointer-events:none;font:600 clamp(13px,1vw,17px)/1.4 var(--sans);color:#26222c;--y:#ffe100;--violet:#6326ed;--ink:#22202a;--tap:36px;--g:10px;--c:14px}
+#stage .ws-control :is(button,aside,dialog){pointer-events:auto}
+#stage .ws-control .ws-tab{float:right;color:#fff;background:#191523ed;border:1px solid #a898cb;border-left:4px solid #ffe100;padding:.28em .78em;box-shadow:0 5px 14px #130b3080}
+.ws-control .ws-tab i{width:54px;height:31px;background:var(--rostrum) center / contain no-repeat}
+.ws-control aside header.with-screen{color:#fff;background:var(--rostrum) right 3.9em center / auto 96% no-repeat,linear-gradient(121deg,#231d35,#53446f);min-height:4.6em;margin:-.86em -.86em .75em;padding:.56em .84em;border-bottom:2px solid #ff386c}
+.ws-control aside header.with-screen button{color:#1d162f;background:#fff}
+body:has(.ws-control aside:not([hidden])) #radio7{visibility:hidden;pointer-events:none}
+@media(min-width:980px) and (min-height:540px){.atelier15.ws-editor .ws-title{padding-left:5.7em;background:var(--rostrum) left center / auto 100% no-repeat}}
+.ws-control aside{clear:both;position:absolute;right:0;top:3.8em;max-height:calc(72dvh - 4em);overflow:auto;overscroll-behavior:contain;width:min(354px,88vw);background:linear-gradient(133deg,#fcfcfffa,#dedce9fa);border-radius:6px;border-top:4px solid #ffe100;box-shadow:0 12px 32px #12052980;padding:.86em}
+.ws-control aside[hidden]{display:none}
+.ws-control aside header{display:flex;align-items:center;justify-content:space-between;padding:0 0 .55em}
+.ws-control aside header b{font-size:1.24em}
+.ws-control aside .ws-row{display:flex;gap:.4em;align-items:flex-end;flex-wrap:wrap;margin:.5em 0}
+.ws-control aside .ws-row :is(label,input){min-width:0;flex:auto;width:85px}
+.ws-control aside :is(select,input){width:100%;min-width:0;display:block;height:var(--tap);border:1px solid #aca8be;border-radius:4px;background:white;color:#1c1b2c;padding:.4em;font:inherit}
+.ws-control aside button{font-size:1em;min-height:36px;padding:.44em .66em}
+.ws-control .ws-voice{position:fixed;top:20%;left:50%;transform:translateX(-50%);width:min(65vw,560px);padding:1em;background:#16141eef;color:#fff;border-left:4px solid #ffc900;box-shadow:0 9px 24px #15112960;overflow-wrap:anywhere}
+.ws-control .ws-dia{--ink:#191520;--tap:40px;--g:12px;--c:15px;color:#22202a}
+@media(max-height:540px){
+ #stage .ws-control{top:18%;--tap:32px}
+ #stage .ws-control aside{position:fixed;top:8px;right:8px;max-height:calc(100dvh - 16px)}
+ #stage .ws-control .ws-tab i{width:27px;height:26px}
+}
+/* 官方战役与工坊共用控场台。上下限由当前工具栏及三张干员卡的绘制位置确定。 */
+.map15 .mode15 button{white-space:nowrap}
+@media(max-aspect-ratio:1/1){.map15 .mode15 button{width:auto;flex:1;padding:.34em;min-width:0}}
+@media(max-width:680px){.map15 .mode15 button{padding:.4em .53em;gap:.3em}.map15 .mode15 button .ic15{display:none}}
+#stage .ws-control{--ws-y:9vh;--ws-height:64vh;--pad:.86em;--tap:36px;--indigo:#9282d4;--ink:#f6f4ff}
+#stage .ws-control:before,#stage .ws-control:after,#stage .ws-control.spread>.ws-tab{display:none}
+#stage .ws-control.spread{top:var(--ws-y);bottom:auto}
+#stage .ws-control>aside{
+ position:absolute;right:0;top:0;max-height:var(--ws-height);width:min(390px,34vw);min-width:min(316px,88vw);
+ box-sizing:border-box;padding:0 var(--pad) var(--pad);background:linear-gradient(135deg,#29263bf0,#191823e8 60%,#171620f2);
+ color:#f3f0ff;border:1px solid #9992ba88;border-top:3px solid #ffe100;border-radius:5px;
+ -webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15);
+ box-shadow:0 1em 2.4em #07051985,inset 0 1px 0 #ffffff13;touch-action:pan-y;
+ scrollbar-width:thin;scrollbar-color:#887eaa #191623;overscroll-behavior:contain
+}
+#stage .ws-control>aside header{position:sticky;top:0;z-index:3;min-height:3.7em;padding:.44em var(--pad);margin:0 calc(-1 * var(--pad)) .65em;background-color:#201e30;border-bottom:1px solid #84799782}
+#stage .ws-control>aside header.with-screen{background:var(--rostrum) right 3.8em center / auto 97% no-repeat,linear-gradient(121deg,#2a273a,#40365d);border-bottom:1px solid #f85689}
+#stage .ws-control>aside header b{font-weight:850;letter-spacing:.03em}
+#stage .ws-control>aside button:not(.yellow,.purple,.pink){background:linear-gradient(135deg,#514d65b8,#312f42d4);color:#eeecf9;border:1px solid #b2a6df47;box-shadow:0 2px 5px #05031439}
+#stage .ws-control>aside button.on{background:#6a4acf;color:#fff;box-shadow:inset 0 -3px #ffe100}
+#stage .ws-control>aside button.warn{color:#ff9db3}
+#stage .ws-control>aside .ws-row{gap:.46em;margin:.5em 0;align-items:flex-end}
+#stage .ws-control>aside label{font-size:.93em;text-align:left;color:#cbc7e2;letter-spacing:.02em}
+#stage .ws-control>aside :is(input,select){background:#161521b8;color:#fff;border:1px solid #9387bd85;padding:.38em;box-shadow:inset 0 1px 3px #06030c61;min-width:0;color-scheme:dark}
+#stage .ws-control>aside input::placeholder{color:#aaa4bd}
+#stage .ws-control>aside :is(input,select):focus-visible{outline:2px solid #ffe100}
+#stage .ws-control>aside .ws-section{font-weight:800;color:#ffe900;letter-spacing:.1em;display:flex;gap:.7em;align-items:center;margin-top:1em}
+#stage .ws-control>aside .ws-section:after{content:"";height:1px;background:#8e87af61;flex:1}
+#stage .ws-control>aside small{color:#b9b3d1;display:block;margin:.8em .1em}
+#stage .ws-control>aside .current{color:#ffe100}
+#stage .ws-control>aside .ws-feed{background:#151321;color:#f2edf9}
+#stage .ws-control>aside .ws-feed b{color:#ffd830}
+#stage .ws-control>aside p{margin:.48em 0;overflow-wrap:anywhere}
+#stage .ws-control .ws-inscribe{
+ --ink:#faf9ff;pointer-events:auto;width:min(530px,94vw);color:var(--ink);color-scheme:dark;
+ border:1px solid #928ab5;box-shadow:0 18px 54px #06050fbf,inset 0 1px 0 #eeeaff59;
+ background:linear-gradient(140deg,#302c44f5,#191826f0);backdrop-filter:blur(14px)
+}
+#stage .ws-control .ws-inscribe>footer{background:#191825cb;border-top:1px solid #a196c653}
+#stage .ws-control .ws-inscribe label{color:#d8d4e9}
+#stage .ws-control .ws-inscribe :is(input,textarea,select){background:#151420c9;color:#fff;border:1px solid #9387bd85;box-shadow:none}
+#stage .ws-control .ws-inscribe :is(input,textarea,select):focus{outline:2px solid #ffe100}
+#stage .ws-control .ws-inscribe button:not(.yellow){background:#49425e;color:#fff;border:1px solid #9387bd85;box-shadow:none}
+#stage .ws-control .ws-inscribe [role=alert]{color:#ff9db3}
+#stage .ws-control .ws-voice{pointer-events:none}
+@media(max-height:540px){
+ #stage .ws-control{--tap:32px;--pad:.65em;font-size:12px}
+ #stage .ws-control>aside{width:min(334px,50vw);min-width:min(295px,90vw)}
+ #stage .ws-control>aside header{min-height:2.85em;padding-block:.29em}
+ #stage .ws-control>aside button{min-height:32px;padding:.4em .61em}
+}
+@media(max-aspect-ratio:1/1){#stage .ws-control>aside{width:min(385px,91vw)}}
+/* 六人房与查看队友。复用原版卡片，右侧独立留出翻页按键的宽度。 */
+@media(min-aspect-ratio:1/1){
+ .map15 .mode15{max-width:58.5%;gap:.32em}
+ .map15 .mode15 button{padding-inline:clamp(7px,1.2vw,22px);gap:.44em}
+}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+ .map15 .mode15 button .ic15, .map15 .mode15 button{padding-inline:.52em}
+}
+@media(max-aspect-ratio:1/1){
+ .map15 .mode15 button{flex:1 1 auto;width:auto;font-size:clamp(12px,3.45vw,17px)}
+}
+@media(max-width:540px) and (orientation:landscape){
+ .map15 .mode15 button{padding-inline:.38em;font-size:11px}
+}
+.atelier15 .ws-room-art{height:clamp(72px,17vh,135px)}
+.atelier15 .ws-dia .ws-room-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(44%,10em),1fr));gap:.7em}
+.atelier15 .ws-dia :is(.ws-size4,.ws-modes4){display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:.42em}
+.atelier15 .ws-dia .ws-modes4:has(>:only-child),.atelier15 .ws-dia .ws-modes4:not(:has(>:nth-child(3))){grid-template-columns:1fr 1fr}
+.atelier15 .ws-dia :is(.ws-size4,.ws-modes4) button{padding-inline:.24em;min-width:0}
+.ws-count4{line-height:1.45}
+.ws-count4 b{color:#512dac}
+.atelier15.ws-six .ws-roster4 .ws-member{gap:.52em;padding:.36em .57em;margin:.4em 0}
+.atelier15.ws-six .ws-roster4 :is(.ws-face,.ws-member.vacant svg){width:3.7em;height:3.7em}
+.atelier15.ws-six .ws-member strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-height:570px) and (orientation:landscape){
+ .atelier15 .ws-dia:has(.ws-room-art){width:min(55em,94vw);max-height:97dvh}
+ .atelier15 .ws-dia:has(.ws-room-art) .ws-body{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:.32em 1em;padding:.7em 1em}
+ .atelier15 .ws-room-art{grid-row:1/5;height:100%;min-height:8em}
+ .atelier15 .ws-dia:has(.ws-room-art) :is(.ws-row,.ws-count4,label){margin:0}
+ .atelier15 .ws-dia:has(.ws-room-art) .ws-body>label{grid-column:2}
+ .atelier15.ws-six .ws-member>div{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:.12em}
+ .atelier15.ws-six .ws-member>div small{grid-column:1/-1}
+ .atelier15.ws-six .ws-member strong{font-size:1.05em}
+ .atelier15.ws-six .ws-roster4 .ws-member{margin-block:.26em;padding-block:.19em;line-height:1.1}
+ .atelier15.ws-six .ws-roster4 :is(.ws-face,.ws-member.vacant svg){width:2.4em;height:2.4em}
+ .atelier15.ws-six .ws-prepare h3{margin:0 0 .32em}
+ .atelier15.ws-six .ws-prepare .ws-row{margin:.46em 0}
+}
+
